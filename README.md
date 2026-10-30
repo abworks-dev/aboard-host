@@ -15,6 +15,10 @@ Aboard Host 是本地优先、独立运行的 Go AI 工作区内核：**共享�
 | 现在做到哪里、什么没有验 | [001工程状态](<specs/001-host-workspace-foundation/tasks.md#current-state>)、[002当前状态](<specs/002-resource-object-commit/tasks.md#当前状态>)、[003唯一当前状态](<specs/003-m6-client-integration/tasks.md#current-state>)；不把内部技术接收、组件测试、真实联合和发行混为一件事 |
 | 设计与开发如何追踪 | 各功能的 [001计划](<specs/001-host-workspace-foundation/plan.md#design-guide>) / [002计划](<specs/002-resource-object-commit/plan.md#design-guide>) / [003计划](<specs/003-m6-client-integration/plan.md#design-guide>) → 原任务的Owner/依赖/US/验证入口 → 原证据；先核[授权](<specs/001-host-workspace-foundation/authorization.md>)与[Spec Kit入口](<#spec-kit-流程入口>) |
 
+## 先看两张架构图
+
+[协作职责图与运行信任边界图](<docs/architecture/README.md>)：先看 Workbench、可信 native 与 Host 各负责什么，再看请求如何进入 Host。图源由本仓唯一维护，Workbench 只引用；这是设计解释，不是第二进度表或产品验收。[项目级 Skill 与局部渲染工具](<tools/diagrams/README.md>)提供固定来源、安装和重新出图方法。
+
 ## 当前状态
 
 只读上面的三份任务状态入口，不在README复制第二进度表。001完整保存/停机重开由原T027承担，汇总证据见[001最终工程验收](<specs/001-host-workspace-foundation/plan.md#101-001最终工程验收汇总t032当前>)；002核心范围与物理发布缺项见[002最终覆盖](<specs/002-resource-object-commit/plan.md#62-t029v209-核心工程最终汇总implemented发布未就绪>)；003区分本仓工程、WB036技术接收/精确生产就绪与完整T018/G306、联合及发行，见[003状态](<specs/003-m6-client-integration/tasks.md#current-state>)和[验证范围](<specs/003-m6-client-integration/tasks.md#verification>)。

@@ -1,0 +1,26 @@
+---
+title: Aboard 协作职责图：谁负责什么
+---
+flowchart TB
+    person_user(["本机用户<br/>[Person] 阅读、编辑与明确确认"])
+    ctr_workbench["Workbench 工作台<br/>[Browser application] React 静态 SPA"]
+    ctr_native["可信本机客户端<br/>[Native application] 页面交付、有限桥与连接"]
+    sys_host["Go Host 工作区内核<br/>[Software system] 唯一授权与正式提交 owner"]
+    ctr_database[("工作区数据库<br/>[Data store] SQLite：状态、版本与引用")]
+    ctr_objects[("工作区不可变对象<br/>[Data store] 原始字节与摘要关联")]
+
+    person_user -->|"查看内容、明确操作"| ctr_workbench
+    ctr_workbench -->|"同源有限动作；不持有 Host bearer"| ctr_native
+    ctr_native -->|"可信认证公共协议"| sys_host
+    sys_host -->|"正式状态读写"| ctr_database
+    sys_host -->|"对象读写与完整性校验"| ctr_objects
+    ctr_database -.->|"关联与摘要引用；非第二写入端"| ctr_objects
+
+    classDef person fill:#f5efe3,stroke:#927044,color:#352a1c
+    classDef client fill:#eaf2fb,stroke:#4577a6,color:#152638
+    classDef trusted fill:#eef7f1,stroke:#4c8060,color:#173622
+    classDef store fill:#f1eef8,stroke:#7a6596,color:#30233e
+    class person_user person
+    class ctr_workbench client
+    class ctr_native,sys_host trusted
+    class ctr_database,ctr_objects store
