@@ -84,18 +84,34 @@ aboard-host recover-installation --config <trusted-config.json> --request <origi
 
 [locator](<.specify/feature.json>)保留 `specs/002-resource-object-commit`；003客户端任务必须显式指定 `specs/003-m6-client-integration`，不因派单切换共享指针。`SPECIFY_INIT_DIR`、`SPECIFY_FEATURE_DIRECTORY` 或 `SPECIFY_FEATURE` 与目标冲突时先调查；不静默忽略旧环境或用Git分支名猜功能。
 
-[项目自有工具](<tools/spec-kit.ps1>)仅提供 Context、Check、Template 检查；不改官方生成脚本、模板和技能，不执行 specify/plan/tasks/implement，也不替代阶段授权或正式 analyze。须从本仓根运行，例如：
+[项目自有入口](<tools/spec-kit.ps1>)提供阶段前置适配及 Context、Check、Template 诊断；本地可读仍不等于已纳入提交树。**统一调用契约**：无论由ab-run选择还是直接调用某个skill，每次进入已有功能的具体阶段，先用`Prerequisites + Stage + 显式FeatureDirectory`；生成技能中的直接路径/前置helper调用以该阶段入口替代，模板helper用本入口的Template。不得在入口返回后裸跑官方helper，也不得把之前Context的临时环境当成当前上下文。入口在同次子进程树中强制no-persist，不改官方生成脚本、模板和技能，不执行或加载技能；技能仍在Agent会话按唯一授权及宪章生命周期门执行。须从本仓根运行，例如：
 
 ```powershell
-# 002仍为默认locator；本次调用临时覆盖显式003供子进程继承，结束恢复，不落盘切换。
+# 002仍为默认locator；每次调用都显式003，结束恢复，不落盘切换。
+# 当前只进入哪个阶段就检查哪个；下面不是自动启动/串行执行两个技能。
+& ./tools/spec-kit.ps1 -FeatureDirectory specs/003-m6-client-integration -Action Prerequisites -Stage plan
+& ./tools/spec-kit.ps1 -FeatureDirectory specs/003-m6-client-integration -Action Prerequisites -Stage analyze
+# 兼容诊断不替代所选阶段的前置检查；模板仍经同一no-persist入口。
 & ./tools/spec-kit.ps1 -FeatureDirectory specs/003-m6-client-integration -Action Context
 & ./tools/spec-kit.ps1 -FeatureDirectory specs/003-m6-client-integration -Action Check
 & ./tools/spec-kit.ps1 -FeatureDirectory specs/003-m6-client-integration -Action Template -TemplateName spec-template
-# 工具回归，不运行Host/native/browser或产品测试。
+# 工具回归，不执行技能、不运行Host/native/browser或产品测试。
 & ./tools/spec-kit.tests.ps1
 ```
 
-入口按 `-PythonExecutable` → 进程级 `SPECKIT_PYTHON_EXECUTABLE` → 兼容旧变量 `SPECKIT_PYTHON` → PATH 中 `python` 的顺序选择已有解释器，并核验Python3且可导入PyYAML；拒绝商店占位程序，不安装依赖。任一显式配置无效则失败、不静默回退。入口临时设置解释器、功能目录、`SPECIFY_FEATURE_NO_PERSIST=1` 和本仓忽略临时目录，结束后恢复调用进程环境；检查输出不等于规格质量或业务验收通过。
+`-Stage`只与`-Action Prerequisites`成对使用，接受下表阶段（不带`speckit-`前缀）；参数冲突或目标/环境冲突硬失败，不回退到002、分支名或最新目录。保留官方JSON关键字段，另返回`STAGE`、`SKILL`、`STAGE_EXECUTED=false`和结构检查边界；返回skill名称不证明技能可见或已加载。
+
+| 既有功能阶段 | 实际结构前置与调用 |
+| --- | --- |
+| specify | 仅已有目录及spec文件的路径解析；不分配新功能 |
+| clarify、plan | 非空spec；PathsOnly解析，不要求尚待生成的plan/tasks |
+| tasks | 非空spec/plan；原普通helper的RequireSpec，不要求已有tasks |
+| analyze、implement、converge、taskstoissues | 非空spec/plan/tasks；保留原普通helper的RequireSpec、RequireTasks、IncludeTasks，不用PathsOnly代替 |
+| checklist | 非空spec/plan；保留原普通helper的plan前置及checklist-template组合输出 |
+
+完整tasks、澄清、明确批准、逐项宪章检查、当前analyze、依赖与验收等仍由Agent核对，文件非空或JSON成功均不能代判；只进入已授权阶段，不自动补前置/跨阶段。analyze只读，不生成报告、修复或更新locator。converge的原tasks写入边界不变；taskstoissues已弃用，前置检查不授权创建外部issue。constitution属仓级治理，须核专门授权，不伪装为功能阶段；所需模板可直接只读读取。新功能创建不在本入口范围内，须按已授权specify规则处理，禁止借旧生成helper改002共享指针或创建分支；若确需改变共享locator，先取得该变更的明确授权，创建后再使用已有功能入口。
+
+入口按 `-PythonExecutable` → 进程级 `SPECKIT_PYTHON_EXECUTABLE` → 兼容旧变量 `SPECKIT_PYTHON` → PATH 中 `python` 的顺序选择已有解释器，并核验Python3且可导入PyYAML；拒绝商店占位程序，不安装依赖。任一显式配置无效则失败、不静默回退。入口临时设置解释器、显式功能及`SPECIFY_FEATURE_NO_PERSIST=1`，成功/失败均恢复调用进程环境。只有Template或checklist模板组合创建本仓ignored临时目录；analyze等无模板前置不创建诊断目录或文件。入口能约束经过它的helper子树，不能拦截任意shell绕行、改变后续独立调用的环境、授予权限或证明Agent实际遵循语义门；根规则是代理调用契约，不是OS沙箱。
 
 Spec Kit 1.2.1 / AB Agent-first Baseline 0.1.0 的安装属于[已有工具基线记录](<docs/spec-kit-baseline.md>)，不是 Host 运行证据。2026-10-29核对新位置的 `.data/tools-bin/specify.exe` 缺失；既有技能/脚本仍可按上面检查，CLI安装维护命令不能照抄历史机器路径或擅自重初始化。已生成的 bundled workflow 不等于当前已启用流程，不能用它省略本仓 clarify/批准/analyze 门。
 
