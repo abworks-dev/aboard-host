@@ -626,6 +626,11 @@ Host接收、重启和物理尾仅引用Host原owner证据。
 - **未闭门与失败留存**：实际Windows150% DPI、可信OS拖动／双击／边缘拖缩放／贴靠／Win方向键、真实Alt+F4及两模式全部键盘组合未完整验证；本机只证明DPI96及相应布局，不能以CSS模拟或组件代签。production CDP首观察失败系go-webview2加载器清空外部调试环境参数，未放宽生产调试策略；后改用隔离test入口WindowExecJS观测真实嵌入前端。前端测试初次类型／Escape时机错误、生产UIA观察器模式错误、idle脚本true拼写错误均保留原输出，未改产品断言求绿。原T088／US11未闭门、用户接受和发行仍保持原状态；T092只取得本节所列子范围，不签完整SC035–038。
 - **文档与资源收尾**：沿同base运行全域结构检查，首轮仅原plan到tasks fragment断链失败，保留[首原输出](<../../.data/logs/us13-titlebar-final-structure.log>)；当前链接已指向原有真实anchor，最终同一检查器结果见[收尾原输出](<../../.data/logs/us13-titlebar-final-structure-r2.log>)。本批未改文档工具／检查fixture，沿实际delta复用上批run-dnzyanj1的checker-tests及ci-tests成功，不重跑无关业务或合成，不代远端CI。27项交付绑定再次核对无漂移；[末次资源采样](<../../.data/logs/us13-final-resource-sample.json>)中47561–47564监听0、本批选定产品／观察器活进程0，原实际尾与进程Wait是结束owner，采样不代原尾。
 
+### 2026-11-24 启动器界面轻改版复验
+
+- 将运行状态与主操作同区呈现，指定浏览器收进菜单，开发工具移至辅助区，完整环境字段归入运行细节。前端 71 项测试通过，覆盖菜单键盘和派发、环境字段显示与原生命周期呈现。原构建器生成独立候选 `unslop-20261124-v1`，启动器版本 `20261124T141208Z-86948ac13008`。候选经显式清单校验启动，使用独立 Home 和 47971／47972，默认入口仍指向原包。
+- 实窗测试最初缺少初始模式预检，并将收起的诊断标签计入可见控件；诊断打开后仍使用旧日志标题选择器，补取窄窗截图时也缺少对应阶段许可。修正均限测试夹具与观察器。复验 `TestActualLauncherWindowThemes` 退出 0，真实 WebView 在 DPI96 下通过默认 960×760、最小 700×600、窄窗诊断展开、主题切换和正常重开。原测试记录服务启动 0。CSS 150% 仅是补充检查，真实 Windows 150% DPI 和生产运行态的完整窗口及退出矩阵仍沿原任务待验。
+
 <a id="us14-recovery-20261116"></a>
 
 ## US14中断续接：实现与联合证据（2026-11-16起；当前结论见本节末及原tasks）
@@ -654,6 +659,32 @@ Host接收、重启和物理尾仅引用Host原owner证据。
 - **独立生产交付（r10）**：[构建原输出](<../../.data/logs/003-validation/us14-delivery-build-20261117-r10.log>)exit 0，重新构建前端、helper和Wails production；产物位于[独立程序目录](<../../.data/launcher/us14-multitab-20261117-r10/>)，未改变当前默认选择或启动现有运行。相关SHA-256已核对：launcher `34acf52542c24d3b29ef7d9de4a5e05702edc067db5788425fccc67d5f404f6a`，helper `e76965f258a1c136be6367516f93f238ec63beeff4963c252740581752920fc8`，runtime `1b95301adf66e566a77bb19c31f0245a6e9bc37f25c34bc757ff61bc2d60e7d3`，driver `18803c4dd40e74f9659810f4254e23a1f12474d843bca0fb9f3da6b595139ef8`。runtime绑定本项目、Workbench源码、独立home `us14-multitab-20261117-r10`及43181／43182端口；固定r4 Host／client指纹与本节已验输入一致。构建器按既定行为创建空home，后核无文件／子目录；早先“home不应存在”的观察器断言不适用于该构建契约，不是产品失败，未据此重跑构建。
 - **真实入口与生产包证据边界**：Wails actual使用`test -c`二进制和当时embedded frontend，未重新构建前端；其[输入清单](<../../.data/launcher-builds/us14-button-19fe2a92aea7437d8c5c4e55466ede51/inputs-before.json>)与[产物清单](<../../.data/launcher-builds/us14-button-19fe2a92aea7437d8c5c4e55466ede51/artifacts.json>)保留当次hash。没有当次前端源码／dist历史聚合hash，不能以当前hash补签，也不把test binary PASS当成r10生产字节实际运行通过。r10此次结论是生产构建和相关输入核对passed；普通／开发业务闭环及真实Wails入口沿上述各自已验输入复用，后续差集仅测试与文档，无新增产品逻辑。实际BFCache命中仍unverified；新Document真实返回已passed，不将未命中扩为阻断本批的额外矩阵。
 - **文档与当前收口**：Workbench本轮全域检查已passed：21／21维护文档、0错误0警告，1786个unverified引用和1项review照实保留，见其[原输出](<../../../aboard-workbench/.data/logs/multitab-connection-20261116-r1/docs-us14-closure-20261117.log>)。Host本轮完整文档检查已passed，退出码0：[回执](<../../.data/logs/docs-validation/run-2r8vh_f2/results.json>)记录全域结构检查60份文档、0错误0警告，检查器112项（1项因Windows 1314符号链接权限skipped）与CI工具42项均通过。T093–T096完整承诺已复核并收口；本次仅回填任务状态与证据，工具和产品输入未变，状态差集再运行全域结构检查，复用本轮工具测试结果。旧US11–US13未闭门独立保留。
+
+<a id="us14-browser-choice-playwright-20261118"></a>
+
+### 当前运行的指定浏览器入口与 Playwright 实测（2026-11-18）
+
+- 启动器新增 Chrome 和 Edge 两个入口。控制链使用当前 ready 的原 run，helper 按请求 ID 关联目标和短时一次性票据。Windows 私有派发使用固定浏览器类。普通 Open 仍走默认浏览器。受影响的 launcher/helper Go 测试、前端 65 项测试和 Vite 构建通过，另构建了[独立启动包](<../../.data/launcher/us14-browser-choice-20261118-r1/launch.json>)。launcher SHA-256 为 `a5ff07835296b361a51bdbc795099f73850b0b597a762a70bf113d7292f19230`，runtime SHA-256 为 `2df1cbecb7e6fcc85986d3f5493367f5727fde29c395bf1c6db09becbef5bc5c`。
+- [Playwright 联合测试](<../../tools/experience/multitab_playwright_actual_windows_test.go>)以原 normal helper 和固定 r4 Host/Client 跑同一个全新合成运行。测试核对两条指定命令关联各自目标，初始、Chrome 和 Edge 三次准入材料独立，且对应同一 Workbench。最终派发在私有 seam 交给 Playwright，分别运行独立配置的 Chrome 157.0.8103.79 与 Edge 157.0.4341.60。r3 退出码 0，输出 `PASS chrome-saved edge-stale same-baseline=true formal-readback=true peer-read=true`。两浏览器读同一记录基线、并行预览并发出确认，Chrome 保存成功，Edge 收到陈旧冲突，两边正式读回同一胜出值。原 Stop、Wait 与 EOF 均已确认。
+- r1 和 r2 均退出 1，原输出分别为 `Playwright observer FAIL seed` 和 `Playwright observer FAIL seed-context`，均停在种子工作区阶段，原 Stop、Wait 与 EOF 已确认。r3 调整观察器，沿原用例的首个连接面板等待明确 ready 文本，并分别标记导航、净化 URL 与页面状态。应用及固定产品输入沿用。US14 原普通／开发、容量和安全证据仍按上文范围适用。本次真实证据覆盖 normal helper 命令、准入与业务闭环。该 Playwright 轮次未覆盖生产包的实际点击、Windows ShellExecute 到选定浏览器的最后一跳及开发模式的异种浏览器组合。
+- 随后的 Windows 桌面实测使用上述 launcher 的相同字节，以独立合成目录重设 runtime 的 homeBase。通过启动器普通模式启动后，分别点击 Chrome 与 Edge 按钮。桌面 r8 对每个按钮记录了点击前的标签标识，随后在 `chrome.exe` 和 `msedge.exe` 中分别观察到新增且选中的标签。两页都命中本轮客户端监听端口的干净路径 `/app/records`，工作台文档内都出现“当前文本”。由此确认两个生产按钮在 Windows 上打开对应浏览器的工作台记录页。
+- 桌面观察器早期分别遇到启动前置、窗口识别及根路径匹配错误。r8 已确认两个页面并观察到 Stop 成功，附加的无障碍树状态文本断言未满足，观察期限内启动器和 runner 仍在。**r9（早期运行，补录）** 最初缺少工作区读取回执。2026-11-19 原观察器作业 `bash-e8186a414a7945e3` 返回完整输出，Chrome 和 Edge 各自读到同一合成工作区，Stop 成功。观察器退出码为 0，末次采样为 `launcher-exited=False runner-exited=False`。r20 因无障碍树父节点比较调用错误中断读取验证，同轮 Stop、launcher 与 runner 退出已确认。
+- **r21（生产浏览器按钮的最新实测）** 使用相同生产 launcher 字节和隔离合成 home。Windows 在 Chrome 与 Edge 中分别打开了同一 owned origin 的新标签。两页均通过原界面的「工作区管理」→「读取工作区列表」读到合成工作区 `4fde9bd4-6b4d-48a1-9355-1d8a8f5730d1`，读取前均无该行。Stop 后原 helper 与 client 已结束。点击「退出 Aboard」后约 0.63 秒观察到 launcher 与 runner 均退出。观察器退出码 0，见 [r21 桌面回执](<../../.data/experience/production-browser-choice-r21.observer.log#L9>)。
+- 历史驻留复核覆盖原合成 launcher PID `55592`、r8 `62528`、r9 `57688`。原进程身份、窗口与 Job 已核对，三个 Job 的成员列表均为空。以各自生产包的固定 launcher/runtime 查询 `status`，三个实例均报告 `generationEnded=true`、`sessionResourcesEnded=true`、`managerExiting=true`。三个 GUI 线程仍响应，单次 Windows Wait Chain Traversal 均未观察到等待链或环。原 `55592` 的窗口仍显示「正在退出…」。探针为 [Job 成员](<../../.data/experience/inspect-production-launcher-job.ps1>)、[只读状态](<../../.data/experience/query-production-launcher-status.py>)与[窗口线程](<../../.data/experience/inspect-production-launcher-waitchain.ps1>)。
+- 退出诊断构建以 `aboardexittrace` 和 Go atomic coverage 观察关闭门、`runtime.Quit` 与固定 Wails v2.11.0 的 `winc.Exit`。r1 因覆盖率配置未包含主包，在出现主窗口前进入原生错误弹窗。关闭该弹窗后 launcher 和 runner 均退出 `2`，未执行 Start。r2 补齐覆盖包与独立 `GOCOVERDIR` 后构建通过，保留 r1 原始结果。见 [r1 退出记录](<../../.data/experience/exit-probe-20261118-r1/modal-exit.json>)。
+- r2 诊断 launcher SHA-256 `e57aec594fa922880a55021e6b4a49099d21a7a1ca07f9b1b25f3ea78ce26bf5` 使用原固定 helper 与 source driver。一次 Windows 原窗口「启动 → 停止 → 退出 Aboard」确认 helper `66672` 和 client `68264` 先结束，launcher `36744` 在点击退出后 `692 ms` 内退出 `0`，runner `67072` 同样退出 `0`。同 PID 的 TID `62308` 依次记录 `close-gate-ready-with-dispatch`、`runtime-quit-enter`、`before-close-allowed`、`runtime-quit-return`。主窗口 TID `46372` 记录 `gui-loop-ended`，`winc.Exit` 的 `PostQuitMessage(0)` 覆盖计数从 `0` 变为 `1`，进程退出样本同为 `1`。GUI 退出后清除回调再检查排空，随后出现的 `close-gate-ready-without-dispatch` 属于收尾。见 [实际运行](<../../.data/experience/exit-probe-20261118-r2/actual.log>)、[同进程 trace](<../../.data/experience/exit-probe-20261118-r2/home/launcher-exit.trace>)、[启动样本](<../../.data/experience/exit-probe-20261118-r2/launcher-exit-startup.winc.coverprofile#L27>)、[关闭样本](<../../.data/experience/exit-probe-20261118-r2/launcher-exit-shutdown.winc.coverprofile#L27>)与[退出样本](<../../.data/experience/exit-probe-20261118-r2/go-cover-default.winc.coverprofile#L27>)。
+- 历史驻留根因仍为 unknown。旧回执只能证明已进入退出、原运行结束及 Job 排空。源码显示关闭门可能在异步 `OnStartup` 安装 `requestClose` 前锁存 `allowClose`，使后续轮询跳过派发。同 PID 在退出前已有 `tray=ok` 可以排除此分支，窗口按钮可用则不足以排除。回调已安装时，Wails 的跨线程 `Invoke` 入队后调用 `PostMessage`，该版本未检查返回值。再次复现时以同 PID 的采样定位阻点，并保留原进程排空证据。见 [启动回调](<../../cmd/aboard-launcher/main_windows.go#L192>)和[关闭轮询](<../../cmd/aboard-launcher/controller_lifecycle.go#L107>)。
+- 2026-11-19 组件诊断走原控制 `exit` 回执与关闭轮询。回执完成前两组均等待。回执完成后，先过关闭门、后装回调时，`allowClose=true` 且再轮询两次仍派发 `0` 次。先装回调时同一轮询派发 `1` 次。该对照复现了启动器漏派发机制。原命名管道的退出回执保护测试也已通过。三个历史 PID 的归档均缺少退出前同实例 `tray=ok` 或回调安装记录，目前无法判定其中任一实例是否命中。见[顺序对照](<../../cmd/aboard-launcher/exit_order_diagnostic_windows_test.go#L8>)。
+- 隔离诊断构建 r1 的 launcher SHA-256 `96f476d880c92ceb840896cc43da002b004b803ccb9dad8c4453e9310e8435a0`、runtime SHA-256 `f0c4166bcaf31adad8628b0aef00e9c991f8312cfd8533b1e0cac04793fbef80`。PID `49644` 的 `request-close-installed` 早于原窗口 Start，随后原 helper `57444`、client `43776` 经 Stop 结束。退出线程 `38924` 经过关闭门并调用 `runtime.Quit`，窗口线程 `63160` 退出消息循环。launcher 在点击退出后 `555 ms` 退出 `0`，runner `61448` 退出 `0`。见[运行记录](<../../.data/experience/exit-order-20261119-r1/actual.log#L2>)与[同进程 trace](<../../.data/experience/exit-order-20261119-r1/home/launcher-exit.trace#L2>)。
+- 同一诊断 launcher 在新合成 home 中通过控制入口提前退出。PID `56064` 已确认资源结束，关闭轮询先记录 `close-gate-ready-without-dispatch`，约 159 ms 后才安装退出回调。约两秒后仍采到驻留，期间没有 `runtime-quit-enter`。该路径在进入 Wails 前就漏掉了退出请求。观察器读取活跃日志时遇到共享冲突并退出 `1`。随后 launcher 与 runner 均已消失，最终退出原因和退出码未知。见[退出回执](<../../.data/experience/exit-order-20261119-r2/exit.json>)和[同进程时间线](<../../.data/experience/exit-order-20261119-r2/home/launcher-exit.trace#L3>)。
+- 退出调用自己的 `PostMessageW` 返回值已实测为 TRUE（`@eax=1`）。VS 附加隔离实例后，对 `USER32.dll` 的 `PostMessageW` 入口 `0x7ffdf5f1af40` 绑定函数断点，7 次命中全部锚定同一窗口 `hwnd=0x5b1f78`、消息 `msg=50245`，每次返回均 `eax=1`、同线程、返回地址与栈对齐。其中一次 `17:24:34.7405892Z` 进入、`.8377680Z` 返回，正落在同线程 TID `57352` 的 `runtime-quit-enter`（`.6148369Z`）与 `runtime-quit-return`（`.8658672Z`）之间，证实退出派发本身的跨线程投递成功；此轮 PID `69156` 为健康退出，UIA 退出后进程与 runner 均以 `0` 结束。真实消息 ID 为 `50245`（ANSI 形态）：固定 Wails `winc/utils.go:102–105` 用 `StringToUTF16Ptr` 生成名称，`winc/w32/user32.go:235–237` 却传给 `RegisterWindowMessageA`，ANSI 只读到首字母 `W` 后即遇零字节，按 Unicode 全名注册得到的是 `50439`；此前一次 PID `71272` 观察器用 Unicode 全名筛选而漏掉退出，另一首次尝试函数断点注册失败（`0x89711013`，行列传 `-1`）。见[原始断点记录](<../../.data/experience/exit-post-20261119-r2/vs-native.log>)、[退出实跑](<../../.data/experience/exit-post-20261119-r2/actual.log>)、[同实例线程记录](<../../.data/experience/exit-post-20261119-r2/home/launcher-exit.trace>)。需注意实测 `=1` 来自健康路径；复现的驻留实例（PID `56064`）在 `runtime-quit-enter` 之前就已由关闭门闩锁 `allowClose`，根本未走到 `PostMessage`，其驻留是更早的回调安装时序竞态，而非投递失败。Wails 丢弃 `BOOL`，窗口线程收到一次唤醒就会取走当时队列里的所有回调。此前 r2 全程进入跨线程投递块 40 次、消息处理器 39 次、执行 `winc.Exit` 1 次，无法据此把某次投递配给退出回调。本机 Win32k 的 59、61、426 号事件模板也未提供 API 返回值。见[调用点、覆盖计数与事件字段](<../../.data/experience/exit-post-20261119-r1/README.md#why-the-individual-return-is-still-open>)。
+
+<a id="us10-launcher-about-version-actual-20261119"></a>
+
+## 启动器「关于」构建版本实测（2026-11-19）
+
+- 独立候选 `about-version-20261119` 的[构建回执](<../../.data/about-version-build.log#L13>)给出版本 `20261118T184130Z-4d361331b527`。启动器 SHA-256 `7c4682d5eccbec0e4e1796f435953be13bf044ae4f15cd9ec3b46105fa7204f3`，runtime SHA-256 `37aa91f08ec98a1c36c227a6118055ac2f37ad91b8db8096b7ab76293072383f`。前端 68 项测试及 TypeScript 类型检查通过，覆盖版本值、缺失或无效值与键盘关闭。
+- 显式 manifest 启动的 `wailsWindow` 实例 PID `56304` 打开「关于 Aboard」，显示的版本与构建回执逐字一致。关闭对话框后，经「退出 Aboard」空闲退出 `0`。首次观察器因 UIA 不支持 `InvokePattern` 退出 `1`，改用窗口命中核对后的鼠标点击，在原 PID 完成验证。见[首次观察](<../../.data/about-version-actual.log#L1>)和[同窗口验证](<../../.data/about-version-confirmed.log#L1>)。
 
 <a id="us11-public-restart-actual-20261117"></a>
 
@@ -728,4 +759,204 @@ Host接收、重启和物理尾仅引用Host原owner证据。
 - **仍需实际证明**：A包括旧Document／能力失效、迟到Response与continuation隔离以及零自动业务重放；B包括新代次可信入口显式新配对，旧token／pairingCode不复用；C包括同一Vite的CSS／叶UI即时更新且无额外pair／boot／confirm、核心改动产生新Document并各一次boot及旧能力拒绝、Vite断线重连不重放业务。T074–T079定义、顺序、依赖与未勾状态保持；流程简化不将WB134／WB135或A／B／C签为通过。
 - **证据与能力边界**：既有公开runtime 243.52s、native HTTP 260.00s、独立source 1.18s及人工代次启停事实各守原范围；不因文档变化重跑，不拼成浏览器验收。完整输入111文件与三处realpath一致已取代旧不匹配结论，但不再是日常浏览器观察的独立门。人工Stop／Start可能重建Vite，不能证明保留的自动restart跨Go代次同Vite合同；自动restart与浏览器观察继续分轴。外置`SourceCacheRoot`目前仅测试接缝赋值，普通开发模式仍在Workbench的`node_modules`下创建`.vite-aboard-*`缓存叶，不宣称日常路径已交付外置cache。
 - **规则调整范围**：现有项目仓规已要求继承用户取舍、禁止把可选完善升级为前置，并优先复用已有工具；本次拟在同一规则补充“验收义务与取证装置分开、真实入口及已有工具优先”，由原plan／tasks说明替换的适用范围。根AGENTS的两次原子写入均因其他进程占用而失败（`ACCESS_DENIED`／`os error 32`，`effectState=none`），该补句尚未落盘，未绕过文件工具或终止占用者；三处功能文档的调整已落盘。现有宪章与Spec Kit生命周期继续适用，无需修改官方生成技能、模板或脚本，也不增加新的检查流程。本次文档结构结果见实际全域检查输出，未验门与历史unknown保留。
+- **隔离 CSS HMR 六样本（2026-11-19）**。沿用 R9 隔离 Workbench 源码和 Vite 配置，经现有 `startWorkbenchDevelopment` 组件入口，在同一已打开的无头 Chrome 页面交替改变根背景色。从文件写入或改名替换完成，计至首个读到新计算背景色的 `requestAnimationFrame`，六次均保持同一 Document。原位写入为 67.8–69.9、62.2–64.3、58.0–60.2 ms，临时同目录文件改名覆盖为 66.9–69.0、52.0–54.0、57.6–59.6 ms，区间为跨时钟误差界。此次隔离 Launcher 在 WebView2 启动阶段退出（`0xc0000005`），故计时仅覆盖组件入口和浏览器帧回调。R9 原生入口两次原子保存漏更新的原因仍未知。见[写入计时脚本](<../../.launcher-fixtures/us15-0d32a0d53b204d23a6a46e69e9320007/evidence/hmr-probe.mjs>)、[浏览器观察脚本](<../../.launcher-fixtures/us15-0d32a0d53b204d23a6a46e69e9320007/evidence/hmr-browser.js>)和 [R9 原生闭环](#us15-r9-agent-loop)。
+- **隔离 Go 构建与重新打开（R9 历史时间戳）**。以包含 Go 响应头改动的隔离源码和固定 Go 1.27.2 构建三产物候选。从 `request-r9-build.json` 写入到已校验候选 `generation-96643715` 的清单写入为 **81.655 s**（Unix ms 1794993056598 → 1794993138253，含控制及构建开销）。原代继续服务，显式 Reopen 后才读到新响应头 `reopened-v1`。从 `request-r9-reopen.json` 写入到人工查询并落盘 generation 2 `ready` 回执为 **28.387 s**（1794993258941 → 1794993287328，含人工查询间隔）。Go 保存到首次新版本响应仍未计时。见 [R9 原生闭环](#us15-r9-agent-loop)。
 
+<a id="us11-failed-end-diagnosability-20261118"></a>
+### 正常停止被报“运行失败”的定位与诊断修复（2026-11-18）
+
+用户于2026-11-18报告：开发模式下点击正常停止后，启动器显示“运行失败／运行已结束但报告失败”，同时组件区全部显示“未运行”、页面会话显示“页面接入已失效”，随后再点启动即可正常运行。该现象此前出现过两次（旧构建，01:52起的r1启动器上：02:36:41与03:00:53两代停止）。本条记录定位范围与本次最小修复，**不把历史两次失败标为已查明**。
+
+- **判定的两个触发源**（`cmd/aboard-launcher/controller.go`）：`c.failedSeen = e.State == "failed"`（:400，仅当helper事件的`run`已结束且`Owned`为假）；`c.endErr`（:446，finish回调的Wait/EOF错误）。`settleEndLocked`（:462）在`c.stoppedSeen && !c.badProtocol`时按`if c.endErr != nil || c.failedSeen`落`State="failed"`，否则落`stopped`。
+- **helper侧失败类别**（`tools/experience/`）：`classifyOriginalClientResult(session, client.err == nil, diagnosticClean)`（`main_windows.go:602`）要求三项全真：会话状态为`confirmed`（`internal/clientnative/launcher_windows.go:55`要求`err==nil && view.Ended && view.SessionGeneration!=""`，未请求End为`notRequested`）、客户端进程干净退出、诊断无额外输出（`self_diagnostic_windows.go:13`只允许空串或唯一Go/Sonic fallback警告）。三者任一不满足即返回`clientFinalResultUnconfirmed`，original客户端以`fail(err)`上报`run/failed`。
+- **原始缺口**：launcher的`safeFailureMessage`（`controller.go:341`）是闭合白名单，只接受固定stopFailure句；helper该次携带的`stage`文本被丢弃，且`failed`分支只用通用“检查原运行诊断后再启动”。`development/manager-run.json`与`development/experience.json`都不含错误字段，故历史两次失败的原因**无法事后追溯**，保持unknown。
+- **本次修复（仅提升可诊断性，不改合格判定）**：`controller.go`新增`endFailure string`（`beginLocked`清空）；`safeFailureMessage`扩充为含helper阶段句与三条新增类别句；`accept`的`failed`分支仅在`failedSeen`时用`safeFailureMessage(e.Message)`取值（私有文本永不进UI）；`settleEndLocked`的`next`改在该值非空时显示之。`tools/experience/client_result_windows.go`新增`clientResultStage(err)`按`!sessionConfirmed`／`!processClean`／诊断次序返回三条固定句（`客户端进程已结束，但原生会话结束未确认；请检查详情`、`客户端进程结束码未确认或非零；请检查详情`、`客户端诊断输出非预期；请保留现场调查`），`main_windows.go`在返回前把它们写入`control.stage`。**未**放宽`confirmed`／退出码／诊断三项条件，也未把失败改写成成功。
+- **测试**：`cmd/aboard-launcher/diagnostic_windows_test.go` `TestLauncherFinishedRunReportsOnlyFixedHelperReason`覆盖通用句、三条类别句与私有文本拒绝；`tools/experience/client_result_windows_test.go` `TestClientResultStageNamesFirstRefusingFact`覆盖三类优先序与非匹配错误返回空。聚焦运行`ok cmd/aboard-launcher 0.906s`（`LAUNCHER_EXIT=0`）、`ok tools/experience 5.796s`（`EXPERIENCE_EXIT=0`），日志`.data/logs/003-validation/us11-dev-launcher-20261118-r4/`（构建）与本次终端输出；首次`gofmt`检查暴露测试补充时误删原函数签名（`expected declaration, found 'for'`），已补回函数头后通过。重建产物`.data/launcher/us11-dev-20261118-r4/`：`aboard-launcher.exe`15,755,264 bytes SHA256`dc21be5f46e181041c6b378d36673ef6db3aa1e8a8fc4d7fefc23e928d414a27`、`aboard-experience.exe`29,933,568 bytes SHA256`9272030b9c57e5b1a6bba00fbb04f6393be3a6e248da3ccf5fbea18d1c15f194`（helper因`tools/experience`改动而变化）、`runtime.json`SHA256`5ae7b7cc6f81a507b715cea40c85f55c69c1ea18222ef8da91b96cee21c012ea`（普通模式，无`developmentWatch`，sourceRoot仍为真实Workbench检出）；构建退出码0，日志`.data/logs/003-validation/us11-dev-launcher-20261118-r4/build.txt`。
+- **复现尝试（均未重现）**：在含消息管线的r3构建上共四次开发模式正常停止（03:11:41、03:18:20及随后两次定向尝试）全部显示“已停止／可以重新选择模式并启动”；其中两次分别在工作台页面按F5刷新后停止、关闭标签页后停止。即“页面刷新／丢页”不是失败的充分条件，历史两次失败的具体类别仍unknown，**不据此宣称已修复**，只声明下次失败会显示固定原因句。
+- **边界**：终态标签仍为“运行失败”，是否把“用户主动停止且资源已正常结束、仅会话结论未确认”从失败语义中分离，属产品取舍，本次未改；A／B／C浏览器观察与T078未受影响，仍归Workbench原owner。
+
+<a id="us11-browser-abc-external-observation-20261118"></a>
+### 浏览器 A／B／C 外部观察的接收（2026-11-18）
+
+Workbench 侧观察会话在 r3 普通开发启动器（`aboard-launcher.exe` SHA256`b59d8b2bcd33a030affac1e30c0a0581b411e9728038bd1695dacdd681e9ac19`）上完成了本轮浏览器观察，并把以下脱敏事实转发给 Host。Host 只记录外部可观察结果，**不运行浏览器、不改其代码，也不代签浏览器接受**。
+
+- **A 跨代失效**：保留旧标签页 → 正常停止再启动 → 受监测旧页重连产生新 Document，boot 返回 **403**；用重启前能力显式发起只读探测返回 **403**；探测前窗口内未观察到自动 action；最终 7 个旧产品页均未连接。结论：支持旧能力跨代失效；“无自动重放”限于本次受监测窗口。
+- **B 配对与页面关联**：新一代首次 pair 返回 **200** 且页面实际显示已连接；重复提交同一已消费 code 返回 **409**；正常能力只读探测 **200**；更改 Document 关联后 **403**；旧代能力另有 **403**。未单独保留 code 做跨代复用测试。
+- **C 叶 UI 热更**：临时 CSS 属性即时生效、移除后即时恢复；Document 未更换、页面保持连接，观察窗口内额外 pair／boot／action 均为 **0**。
+- **C 核心模块重载（partial，保留最新失败）**：早期一轮核心模块变更触发新 Document，观察到 **1 次 boot 且返回 200**，新页显示已连接，旧能力探测 **403**，但该次启动 context 在采样时仍在途、后续补充观察超时，context 未收敛。最新一轮（round59）基线 context **200**；核心模块修改后只出现 **1 次 boot 且返回 503**，页面随即断开（`connected=false`）。两轮都没能取得“每个新 Document 仅 boot 一次且重连零重放”的完整计数，故 C 核心维持 partial，且最新失败按原样保留、不被早前 200 覆盖。
+- **C 恢复／重连（未闭合）**：恢复轮观察窗口的起点页面已断开，窗口内未触发恢复变更，也未取得新的 Document／请求证据；按空计数判定“零重放通过”不成立，该项保持未验。
+- **Host 侧对 503 的定位（只读源码，不含结论）**：普通开发模式下 boot 走 `internal/clientbridge/web_session.go:192 webBoot`，其**唯一** 503 出口在 `:292`：`if e != nil || je != nil || view.SessionGeneration != h.hooks.SessionGeneration || protocol.ValidateJSON("ClientContextView", body) != nil { reject(w, 503, "unavailable") }`；配对码已消费为 **409**，Origin／页面关联／已撤销为 **403**，容量为 **429**，输入形状为 **400**。该 boot hook 由 `internal/clientnative/web_bridge_windows.go:119` 提供：`beginWebCall`（`webCalls` 名额或 `stopped`／`cutoff`）→ `c.Context(ctx)` → `registrationIdentityMatches(identity, v)`。因此这条 503 属 Host 侧可用性／身份接缝，不是配对、Origin、CSRF 或 CSP 拒绝；但本次无内部原因记录，**不能**据 503 断定是名额超时、原生 context 报错还是注册身份漂移，具体原因保持 unknown。
+- **卫生与边界**：临时源码探针已移除、相关文件哈希与观察前一致；受操作页面的内存探针已清除；旧标签页与无关用户页保留、启动器保持运行，但最新一轮观察页已断开。结论来自实际浏览器状态与响应，不以启动器 ack 代替；未放宽 Origin／CSRF／CSP，未记录 bearer／pairingCode／正文。Workbench 侧已在 `specs/001-workbench-m6-ui/tasks.md:13` 与 `analysis.md:6` 记录事实与缺口，`host-handoff.md` 因其文件工具返回 `METADATA_UNSUPPORTED: Named Windows streams are not supported` **未写入**；WB134／WB135 均保持未勾选，其 `node scripts/check-docs.mjs --base HEAD` 退出 0（21/21、errors 0、warnings 0、unverified 1808、reviews 1），结构通过不代表浏览器验收通过。
+- **Host 记账**：本条不改变 T078 的未勾状态；A／B 的拒绝事实与 C 叶 UI 可引作 Workbench 侧证据，C 核心重载维持 partial，最终浏览器／HMR 接受仍由 Workbench 原 owner 完成。
+- **本轮全域文档检查（失败保留）**：`python -B tools/check_docs.py` 退出 **1**，`documents=60 errors=1 warnings=0 unverified=2870 task_difference_rows=145`；唯一 error 为 `specs/003-m6-client-integration/tasks.md [duplicate-id] US15 count=2`——该 US15 段（`## US15 Agent开发闭环与GUI接手` 与 `### US15 Verification`，T097–T102）是并发会话在本轮新增的未跟踪内容，其两条标题都命中同一 story id，与本条 A／B／C 差集无关；按跨 owner 边界未改写入，交由该段原 owner 去重后再复核。原输出见[本轮文档结果](<../../.data/logs/003-validation/us11-abc-round59-20261118/docs-final.txt>)。
+
+<a id="us11-boot-refusal-counter-20261118"></a>
+### boot 503 的仅内部分类计数（2026-11-18）
+
+C 核心重载的最新一轮出现“核心改动后一次 boot 503、页面断开”，而该 503 在源码里只有一个出口，无法从外部区分原因。用户本批明确要求：**现在就在 Host 侧给 boot 503 加一条仅内部可见的分类计数，不改变响应体，不影响安全策略**。本条记录实现、测试与未闭门。
+
+- **计数位置与分类**（`internal/clientbridge/web_session.go` 的 boot 判定）：原单一条件按原短路顺序拆成三个分支，各自 `Add(1)` 后再走同一个 `reject(w, 503, "unavailable")`——`e != nil`→`bootContext`（Host 上下文钩子报错）、`je != nil || protocol.ValidateJSON("ClientContextView", body) != nil`→`bootShape`（视图未被接受）、`view.SessionGeneration != h.hooks.SessionGeneration`→`bootGeneration`（原生会话代次不一致）。响应体、状态码、准入与重试语义逐字节不变；计数器在 `Handler` 上以 `atomic.Int64` 保存，因为 boot 路径在调用钩子前已释放 `h.mu`。
+- **只读事实口**：`BootRefusalFacts{Context, Shape, Generation}`＋`Total()`／`Class()`（并列时按 context→shape→generation 的固定次序，零计数返回空串），由 `(*Handler).BootRefusals()` 原子读取；不参与任何判定。
+- **内部传递**：`internal/clientnative/boot_refusal_windows.go` 新增 `startBootRefusalReporting`，按既有 1s 采样器只在总数变化时把事实交给 `BridgeConfig.BootRefusal`；`cmd/aboard-client/boot_refusal_windows.go` 只把三项计数写成一行固定记录 `{"event":"bootRefusal","version":1,"context":N,"shape":N,"generation":N}`（≤256 字节、无 URL／页面标识／凭据，写失败不重试且不关闭借用 writer），并在最终生命周期记录前 `stop()`。仅普通开发模式接线（`cmd/aboard-client/development_windows.go`），生产路径未启用。
+- **helper 侧**：`tools/experience/process_windows.go` 以 `parseBootRefusal` 严格解析（精确 5 key、`version==1`、三项 0..1000000 且总数非零、≤256 字节），不通过即丢弃，**不置 `invalid`、不进入生命周期**；失败终态时 `main_windows.go` 先用该计数映射固定句（`tools/experience/boot_refusal_windows.go` 的 `bootRefusalStage`），无记录时才回落到原 `clientResultStage`。三条固定句为 `工作台 boot 被拒：原生上下文不可用；请检查详情`、`…上下文视图未被接受…`、`…原生会话代次不一致…`，并由 `cmd/aboard-launcher/controller.go` 的 `safeFailureMessage` 白名单显式接纳；私有文本仍不可进 UI。
+- **测试**：`internal/clientbridge/boot_refusal_test.go`（配对后 boot 拒绝分别计入 context／generation，断言 503 响应不泄露类别词，`Class()` 并列与空集稳定）；`tools/experience/boot_refusal_windows_test.go`（记录不扰动生命周期、六类畸形记录被忽略、固定句映射与并列次序）；`cmd/aboard-client/boot_refusal_windows_test.go`（变更才写、零计数不写、`stop()` 后静默、写失败不重试、行内不含 URL／页面／凭据）；`cmd/aboard-launcher/diagnostic_windows_test.go` 增三条 boot 句到既有白名单用例。聚焦结果：`ok internal/clientbridge`、`ok tools/experience`、`ok cmd/aboard-client -run=^TestBootRefusal`、`ok cmd/aboard-launcher` 均 exit 0，原输出在`.data/logs/003-validation/us11-boot-refusal-20261118/`。
+- **重建**：`.data/launcher/us11-dev-20261118-r5/`（普通模式，无`developmentWatch`）：`aboard-launcher.exe`15,934,976 bytes SHA256`e43c378967ea2bfe8f0fb6adc7c98a21c5c502ab31663b4b29ae4cf486eb1e44`、`aboard-experience.exe`29,938,688 bytes SHA256`f9188d157f7d63b746b029a47bab8a36845536dc6ee5cf338ec441a8b84292ea`、`runtime.json`SHA256`b0fb8c865481e967ca0c6379f15efddb1d5231a50e565249cb6d7d31fb8631e7`；构建退出码0，日志`.data/logs/003-validation/us11-dev-launcher-20261118-r5/build.txt`。**未切换正在运行的 r3**，切换会打断已连页面。
+- **本轮全域文档检查（失败保留）**：`python -B tools/check_docs.py` 退出 **1**，唯一 error 仍是 `specs/003-m6-client-integration/tasks.md [duplicate-id] US15 count=2`——并发会话新增的 `## US15 Agent开发闭环与GUI接手` 与 `### US15 Verification` 两名命中同一 story id，非本差集，按跨 owner 边界未改；完整输出见[本轮文档结果](<../../.data/logs/003-validation/us11-boot-refusal-20261118/docs-final.txt>)。
+- **未闭门**：本条只让“下一次失败能说出类别”，不证明 503 已消失，也不把 C 核心 partial 判为通过；类别与 Workbench 观察的对应关系仍需一次真实失败或复现。另记一条与本差集无关的既有失败：`cmd/aboard-client` 的 `TestWorkbenchOrdinaryJournalExitDoesNotRequirePublisher` 等 launch 模型用例单独运行时仍报 `factory called before root admission`（`launch_windows_test.go:170`），该断言属并行会话的 root 记账范围，本次未改；`internal/clientnative` 的 `ABOARD_T012_LOG_ROOT`／WB036 receipt 用例为需要显式输入的门，非本次回归。
+
+<a id="us15-first-actual"></a>
+## US15 首轮 Windows 真实验证（2026-11-18，V060／V061／V065）
+
+- 用公开入口启动独立CLI进程。管理器未运行时状态返回`not_running`。随后取得控制，开发模式Start达到generation 1 ready。
+- 公开Workbench浏览器请求返回HTTP 503。首轮独立合成源码置于`.data`下，Vite对该源码请求返回403，浏览器验证停在入口。前端编辑可见性、Go构建及重开后版本采用仍待验。
+- 原Stop返回已知资源结束并取得双尾。随后CLI Exit被拒，原原因是`stop_pending`。管理器退出及其独立进程首次Wait待证。
+- 后续代码修正将CLI请求触发的manager关闭延至服务端收到回执接收确认（ACK）。当时组件用例待跑。真实复验需采用Vite支持的独立合成输入，核公开入口和页面变化，核Exit回执确认与独立进程Wait，并继续V065余项。运行状态和剩余门见[当前任务与验证](<tasks.md#agent-development-loop>)。
+
+<a id="us15-second-actual"></a>
+## Windows 第二轮真实验证（2026-11-18，ordinary-47691）
+
+- 源码范围修正后，独立合成源码复制到Host项目内的`.launcher-fixtures`，日志仍写入`.data/logs`。普通开发验证明确的同级Workbench或Host项目根内的源码，并使用独立非默认体验home。合成watcher沿用`.data`源码范围。[开发源码判定](<../../cmd/aboard-launcher/development_factory_windows.go#L41>)
+- 固定Go 1.27.2使用本机原生`PATH`与`GOROOT`。PowerShell执行`& ./tools/go.ps1 -GoArgs @('test','./cmd/aboard-launcher','./tools/experience','-count=1')`，启动器和体验工具组件均通过，耗时分别为25.687s、9.796s。源码范围由`TestControlDevelopmentSourceScope`覆盖。[源码范围用例](<../../cmd/aboard-launcher/development_factory_windows_test.go#L96>)
+- 使用更新包`ordinary-47691`进行实际验证。独立CLI查询返回`not_running`。原始manager进程PID 25236创建WebView2后退出，保留的该进程首次Wait返回`-1073741819`（`0xc0000005`）。stderr中的overlay access-denied与异常退出在同次运行出现，因果关系待确认。
+- 该次尝试停在管理器启动阶段。真实浏览器入口、HMR、三产物采用、GUI接手与转交、正常Stop和Exit仍待验证。PID 25236的Wait记录了异常退出。首轮503、`stop_pending`及首轮已知Stop双尾继续保留。[当前任务与验证](<tasks.md#agent-development-loop>)
+
+<a id="us15-r2-idle-takeover"></a>
+## Windows 原生窗口闲置接手与原进程观测（2026-11-18，ordinary-theme-r2-47691）
+
+- R2 启动主题的 4 个定向用例通过，耗时 1.556s。前次固定 runner 两个包的组件结果为 25.687s／9.796s，适用输入及命令见[第二轮组件证据](<#us15-second-actual>)。
+- 公开独立 CLI 取得控制后，原 ID 和相同请求再次返回 `completed/control_granted`。错误实例返回 `rejected/instance_mismatch`，第二 Agent 返回 `rejected/control_not_granted`，同 ID 改参数返回 `rejected/operation_conflict`，调查未知 ID 返回 `unknown/operation_unconfirmed`。本机回执目录为 `.launcher-fixtures/us15-0d32a0d53b204d23a6a46e69e9320007/.data/logs/003-validation/us15-ordinary-theme-r2-47691`。
+- 06:44:15.538 至 06:44:16.028，在 PID 47128 的原生窗口 HWND 441853510 观察到闲置状态由 Agent 控制（generation 0、revision 2）经一次点击“接管控制”变为“人工控制”。转交前独立 CLI 状态查询已返回 `rejected/not_running`，未发送旧 revision 或当前 owner 变更请求。指定转交与恢复控制、build／Stop 在途接手待验。
+- 06:46:33.379 已观察不到该管理器。原进程首次 Wait 和 Job 结论均为 `unknown`。可访问的 Application 日志中匹配的崩溃事件为 0 条，退出原因未明。上次 PID 25236 有自己的异常 Wait，本次退出码、正常 Exit、会话资源尾仍无实证。[当前任务与验证](<tasks.md#agent-development-loop>)
+
+<a id="us15-r3-browser-hmr"></a>
+## 公开 Workbench 页面与热更新中断（2026-11-18，ordinary-theme-r3-47791）
+
+- PID 64736 的独立 CLI 原 ID `r3-start-001` 回执为 `completed/ready`，generation 1、revision 3。可见浏览器打开 `http://127.0.0.1:47791/app/overview` 得到 HTTP 200，标题为 `Aboard Workbench`，`#root` 已挂载直接子元素，页面已有 Vite 注入样式。此时 CSS 标记为空。证据范围为 HTTP 和 DOM。
+- 在独立副本 `source/src/ui/styles.css` 写入 `--aboard-us15-hmr: observed-v1` 后，浏览器等待 15 秒以退出码 1 结束。同一 URL 及 `timeOrigin` 下，计算样式和注入的样式文本均未见新标记。控制台相对时钟 4365739 ms 记录 Clear-Site-Data，4414016 ms 记录 Vite 服务器连接中断，再过 8 ms 首次出现公开 HMR WebSocket `ERR_CONNECTION_REFUSED`。浏览器证据位于该 fixture 的 `evidence/r3-browser-before-edit.log`、`r3-browser-css-hmr.log`、`r3-browser-css-inspect.log`、`r3-browser-console-observation.txt`。本轮停在前端热更新，Go 修改、三产物构建及采用仍待验。
+- 本地时间 06:54:59 收到 manager 存活且开发 ready 通知，06:56:46 收到其原句柄首次 Wait 异常返回通知。原输出 `original manager Wait exited -1073741819`（`0xc0000005`）位于 `.launcher-fixtures/us15-0d32a0d53b204d23a6a46e69e9320007/.data/logs/003-validation/us15-ordinary-theme-r3-47791/original-manager-wait.txt`。准确故障时刻、故障模块和 CSS 修改与异常退出之间的因果关系待查。各资源尾仍为 unknown。GUI 的 Observe 脚本在加载前因 PowerShell 签名检查以 1 退出，R3 无窗口操作记录。
+
+<a id="us15-r4-browser-debug"></a>
+## 浏览器复验与原管理器异常定位（2026-11-18，ordinary-theme-r4-47891）
+
+- 独立 CLI 在启动前返回 `rejected/not_running`。显式启动 PID 46712 后取得控制，开发 Start 原 ID 回执为 `completed/ready`，generation 1、revision 3。回执中的 `generationEnded`、`sessionResourcesEnded`、`managerExiting` 均为 `false`。公开 Workbench 返回 HTTP 200，React 已挂载，Go 标记响应头为空，页面起始 CSS 标记为 `observed-v1`，`timeOrigin` 为 `1794956903246.8`。写入 `observed-v2` 后，同页等待以 `page.waitForFunction: Timeout 15000ms exceeded.` 结束。Go 源码未改，构建和采用未执行。浏览器证据位于独立副本 `.launcher-fixtures/us15-0d32a0d53b204d23a6a46e69e9320007` 的 `evidence/r4-browser-before-edit.log` 和 `evidence/r4-browser-css-hmr.log`。
+- 本地调试观察于 `07:09:05.707+08` 捕获原管理器 first-chance 和 second-chance `0xc0000005`，指令地址归属 `GPP64.dll+0x9e956`。同秒较早 stderr 记录 `GAMEPP`。原进程首次 Wait 为 `3221225477`（`-1073741819`）。模块加载原因及 CSS 编辑与异常退出的因果关系仍待证。实际 GUI 观察返回 `NoProcessFoundForGivenId`，输入次数为 0。
+- 原轮日志只有 status、acquire、start、query、manager Wait，未取得原 Stop 及 generation/source/Vite/session 各尾，资源结论记为 unknown。已核本项目当前无可用且已授权的独立 Windows 验证桌面。
+
+<a id="us15-r4-cli-strict"></a>
+### 无运行中管理器时的独立 CLI 帧边界
+
+- 在 manager 缺席时，以独立进程运行 `--help` 和 `--control --runtime`，在前后固定 R4 exe 与 runtime。`--help` 退出码 0，stderr 为空，stdout 共 1447 字节，命中 11 个公开标记。17 次 `--control` 全部退出码 0、stderr 为空，每次 stdout 均恰好一行有界 JSON，顶层、control、facts 分别恰有 12、12、5 个键。回执未携带候选产物、已填充的 ID、动作、阶段、facts 或禁用标记。
+- 首尾 status、未显式指定目标的 capabilities，以及含合法空白且总长 16,384 字节的有效 JSON 均返回 `rejected/not_running`。16,385 字节、版本 2／缺失／字符串、空帧、畸形 JSON、附加对象／文本、重复键、null 目标、未知字段、字段不适用于当前动作、无目标的 operation 均返回 `rejected/invalid_request`。合法但错误的 runtime/home/进程身份及运行中第二进程竞争在本轮无 manager 条件下未验。R2 已独立覆盖错误实例及第二 Agent 拒绝。观测脚本位于该副本 `evidence/r4-cli-strict.ps1`，SHA-256 为 `2535366fc01c741044506315e2d6b37c84e526fc3831a173dde0bc688deecf54`。
+
+<a id="us15-r5-browser"></a>
+## 第五轮开发现场与原管理器退出（2026-11-18，R5）
+
+- 独立 CLI 启动前取得 `not_running`，显式启动管理器后取得控制，查询 Start 原 ID 得到 `ready`，generation 1、revision 3。原管理器 Job `bash-c4e0231f8267403d` 的 PID 为 2252，首次 Wait 取得 `-1073741819`（`0xc0000005`）。stderr 在 `07:17:52.941–943` 记录 `GAMEPP`。R5 的故障模块未知。原 Stop 与 generation/source/Vite/session 尾缺证，资源状态为 unknown。
+- 原生窗口闲置接手观察在首次 `Get-Process` 即得到 `NoProcessFoundForGivenId`，实际输入次数为 0，指定转交未执行。固定 Vite 8.3.5 的隔离 middleware watcher 在普通保存后 2 ms 观察到文件变化，覆盖组件级文件监听。
+- 浏览器预检报告 `Browser 'dsh' is not open`，会话列表为空。崩溃后恢复的有头浏览器停在 `about:blank`。本轮没有导航到 Workbench，未取得 HTTP 基线，也未执行页面 CSS 保存、HMR 或 Go 版本观察。源码副本的 CSS 仍为 `observed-v2`，共 49,117 字节。
+
+<a id="us15-fixed-build-directory"></a>
+## 固定构建独立复验（2026-11-18）
+
+- 用项目 runner 和已安装的 Go 1.27.2 编译原 `TestDevelopmentRealOfflineBuildClosure`，释放兼容准备锁后执行测试。首次仅返回通用失败。补充构建阶段与原生数字错误码后，测试在 9.94 秒返回退出码 1，原报错为 `development_build_windows_test.go:235: offline fixed-runner generation build development generation directory creation failed (Windows error 5)`。测试程序 SHA-256 为 `f2a277e951ecbcada5eb4c7ac7925db8f25229da4d0f65fbe6b6fea60e918ea3`。固定输入、工具链、兼容缓存和产物父目录检查已通过，失败发生在创建新 generation 子目录时，三产物编译尚未开始。
+- 同一 Go 版本编译的探针（SHA-256 `4e603b76cb94da2aedc6cde2ba109bcd90022b01f33cf87a0874a72aa0b37f5c`）返回 `fixture-mkdirtemp=ok`、`generation-mkdirtemp=errno:5`、`generation-dotnet=ok`，退出码 1。Go 与 PowerShell/.NET 的产物测试使用同一父目录，进程及子目录名不同。
+- 随后的 Go 1.27.2 探针（SHA-256 `40f5d82fd6ff7c0cedb6e5a0d013564224688d5d225c42c4727187d9f3cdc171`）只打开现有目录并关闭句柄。两处目录均可用零权限掩码打开。请求 `FILE_ADD_SUBDIRECTORY` 时，证据目录返回成功，构建输出父目录返回 Windows 错误 5。拒绝发生在打开父目录的权限请求阶段，此时没有提供子目录名。检查窗口内选定的 Defender、Code Integrity 和 AppLocker 事件未命中，拒绝来源仍待定位。
+- 构建诊断改动后，通过 `tools/go.ps1` 和固定 Go 1.27.2 复验构建预检、离线环境、输入漂移、原运行所有权以及候选准入相关启动器测试。退出码 0，包耗时 1.972 秒。三产物实际构建仍停在上述目录权限错误。
+- 在同一次 PowerShell 调用中用 `CreateFileW` 并排检查，再从同一工作目录启动上述 Go 探针。两进程传入相同的权限掩码、共享模式、打开方式与标志，固定 Go 的 `syscall.CreateFile` 将这些参数原样传给 `CreateFileW`。PowerShell 对两处目录请求 `FILE_ADD_SUBDIRECTORY` 均成功，其令牌在 DACL 检查中也获准。Go 探针仍仅在证据目录获准，在构建输出父目录返回 Windows 错误 5。探针退出 0 表示观测执行结束。该结果将差异定位到两进程实际打开目录的结果，Go 进程遭拒的来源仍未知。下一次固定构建须具备原 Go 进程在构建输出父目录创建子目录的条件。V065 还须在可持续运行的 Windows 交互桌面上取得实际采用证据。
+
+<a id="us15-r6-post-reboot"></a>
+## 重启后隔离桌面复验（2026-11-18，R6）
+
+- 恢复时先核对旧进程与监听。旧管理器原 Job 未能证明其子进程已排空，重启后的缺席不能补签该尾。R6 使用同一启动器及新 home、runtime 和端口 48091／48092。独立 CLI 启动前取得 `not_running`，显式启动管理器后取得控制，查询 `r6-start-001` 得到 `ready`、generation 1、revision 3。
+- 原管理器 PID 47388 首次 Wait 为 `-1073741819`（`0xc0000005`）。stderr 在 `15:54:58.199–200` 记录 `GAMEPP-IPC-OVERLAY`。本轮故障指令所属模块未知，R4 的模块定位只适用于 R4。浏览器报告 `Browser 'dsh' is not open`，未取得页面基线。未执行 GUI 接手、源码修改、Stop 或正常 Exit。事后复核该 PID 和两端口均已消失，generation、source、Vite 与 session 的原资源尾仍为 unknown。
+
+- 同一轮另在已确认具备创建子目录权限的独立 Host 源码根运行 `TestDevelopmentRealOfflineBuildClosure`。固定 Go 1.27.2 测试镜像 SHA-256 `f2a277e951ecbcada5eb4c7ac7925db8f25229da4d0f65fbe6b6fea60e918ea3`，输出根起初不存在。原进程退出码 0，149.95 秒。`generation-3084259667` 生成三产物并逐个重新鉴别，验证选中镜像的写入阻挡、被改写回执的拒绝、选中状态与原回执隔离，以及关闭后释放文件钉住。Host SHA-256 `358c3565732637bdfb877ed795ec8844d83309954f827a9cd065ae75fa631412`，Client `8b8c2855c7e9c026ea677c4de4efc39aa2ba7012eebf8787124d6f4a060a443c`，体验工具 `ffccb844ed6dfd10d0711f90373d25b640f43bd23739fb0214d685305125daaf`，manifest `0845c4c5921e67f8aa3cd8e3a6240114e5f0ee4a8dd970bd38c3d28c758315cc`。本次验证到候选产物准入和释放为止。公开 CLI 的 build／reopen、Go 修改后的浏览器采用与资源排空仍待证。上一独立构建的 Windows 错误 5 适用于原仓库输出根。
+
+<a id="us15-idle-crash"></a>
+
+### 空闲管理器的崩溃对照（2026-11-18）
+
+R7 和 R8 均使用 SHA-256 `ea196ec0e1e2aa117883a200412a7b5ff3e0e8c235b323b80dd3050423c492ae` 的管理器、新的隔离 home，启动前 CLI 均返回 `not_running`。两轮都只打开管理器，没有启动开发服务或打开工作台。
+
+- R7 无调试器。PID 48516 在 WebView2 初始化后报告 `GAMEPP-IPC-OVERLAY` 信号量与映射错误，原管理器 Wait 返回 `-1073741819`（`0xc0000005`）。本轮未捕获异常地址。
+- R8 从进程启动开始观察 PID 8100。16:46:34.1419600 加载 `GamePPSdk/1.2.1615.625/GPP64.dll`，约 169 ms 后在 `GPP64.dll+0x9e956` 捕获首次访问冲突，同一地址的二次机会异常随后到达，原进程句柄 Wait 返回 `-1073741819`。文件版本 `3.7.57.625`，签名有效，发布者 `Game Plus Plus Technology Co. Ltd.`，SHA-256 `defc191155d52785c6fa1a31be25699af019bd004364981baeb2d846d0594383`。
+
+R8 空闲与 R4 开发 ready 后的致命异常落在同一模块和偏移。该故障在开发服务启动前也可发生。触发 DLL 内部错误的具体条件仍未知。下一项有判别力的验证是在同版本管理器启动期间确认未加载该覆盖层，依次观察空闲、开发 ready 和正常退出，再续验真实开发闭环。
+
+<a id="us15-r9-agent-loop"></a>
+
+### 关闭覆盖层后的真实 Agent 开发闭环（R9，2026-11-18）
+
+用户关闭游戏加加覆盖层后，在独立源码副本、新输出及合成 home 中使用与 R4/R8 相同 SHA-256 的管理器。启动前独立 CLI 返回 `not_running`。PID 42908 在空闲及开发 ready 时的模块抽查均未见 `GPP64.dll`。同一管理器完成以下操作并正常退出。覆盖层 DLL 内部的故障原因仍未知。
+
+| 观察点 | 实际结果 |
+| --- | --- |
+| 独立 CLI 与窗口 | `us15-actual-agent` 取得控制，`r9-start` 原 ID 返回 generation 1 ready。原生窗口 HWND 1512584 显示同一 Agent、代次与 revision 3。公开地址 `/app/overview` 返回 HTTP 200 并挂载 Workbench。 |
+| Go 修改及构建 | 修改隔离的 Go 响应头。修改前与 `r9-build` 完成后，浏览器在同一公开地址均读到 HTTP 200 且无 `X-Aboard-US15-Go`。固定 Go 1.27.2 三产物候选 `generation-96643715` 已就绪，原代仍提供服务。在途构建期间窗口从 revision 4 接手至 5，原操作继续完成，再显式交回同一 Agent 至 6。 |
+| 重新打开 | `r9-reopen` 引用 `r9-build`。按原 ID 查询得到 starting，随后为 generation 2 ready、revision 7。相同浏览器地址返回 HTTP 200，响应头首次为 `reopened-v1`。 |
+| 前端热更新 | 两次原子替换 CSS 后，本次观察未收到相应更新。对同一文件作等长原位写入后，已打开的页面报告 `/src/ui/styles.css` 的 Vite `beforeUpdate` 和 `afterUpdate`，计算样式变为 `observed-hmr-v9`，`performance.timeOrigin` 保持 `1794993277748.2`。此处可见热更新的实证限于原位写入。 |
+| Stop、转交与退出 | 窗口在 `r9-stop` 等待期间从 revision 8 接手至 9。原 ID 返回 `completed/resources_ended`，`generationEnded` 和 `sessionResourcesEnded` 均为 true。窗口定向交回同一 Agent 至 10，独立 `r9-exit` 返回 revision 11、`managerExiting=true`。启动时保留的原进程句柄 Wait 返回 0，专用浏览器也已关闭。管理器输出另含未指明文件的 `can't open file for write !`，原 Wait 记录已落盘。 |
+
+复核输入为隔离 fixture `us15-0d32a0d53b204d23a6a46e69e9320007`、运行标签 `us15-ordinary-theme-r9-48391`、runtime SHA-256 `c3c34e745301c69b18387b7c1ee24d950ef93ca08b3e4ae7dd2519918e06393d`。独立 CLI 保存回执前经过本轮证据筛查。窗口观察器在预填目标使按钮已启用时先行拒绝，核准原窗口目标值后单次转交成功。本轮未单独发起旧 revision 负请求。先前运行的失败、unknown 及 US11 自动重启同 Vite 的验收仍按各轮记录。
+
+<a id="us15-r10-agent-negatives"></a>
+
+### 独立 CLI 负例及超时恢复（R10，2026-11-18）
+
+同一隔离源码副本部署至新包和合成 home，运行标签 `us15-ordinary-theme-r10-48491`，runtime SHA-256 `8ff4da10a5908989e33214941826bfc93f64bd1878f23363fd01dcf587d8a49e`。独立 CLI 启动 generation 1 后用新进程逐项改动目标、session、generation、revision 和 Agent，均取得拒绝。错误 revision 跨轮验证，R9 接手窗口期间没有发出该请求。
+
+- 在隔离源码中引入 Go 编译错误。`r10-build-failed` 以 `failed/build_failed` 结束，原 ID 查询和完全相同请求返回同一结果。原 generation 保持 ready，构建无候选，操作账本仍为 3 项。变更前、失败后及还原后公开 Workbench 均为 HTTP 200。首次 HTTP 观察缺少 Fetch Metadata，收到 HTTP 503，补足开发入口要求后通过。首次编辑定位用了错误根属性，未修改源码。
+- 修改隔离 launcher 手动输入后，`r10-manual-drift` 拒绝产出候选。还原字节后，`r10-manual-restore-latched` 仍以 `failed/build_failed` 结束。原 generation 始终 ready，公开 Workbench 三次为 HTTP 200，均无 Go 测试响应头。首次观察误把最近操作阶段当成服务就绪状态，后以 `facts.serviceReady` 核验。
+- 单次真实 Stop 已准入后，父进程暂缓读取独立 CLI stdout，等待原命令 PID 57712 超时。另一条独立 CLI 通过原 ID 查询，再以原请求重放，账本保持 6 项，revision 保持 7。恢复读取后，原 CLI Wait 为 0。Stop 回执的 `generationEnded` 和 `sessionResourcesEnded` 均为 true。该实验覆盖调用方命令超时，管道中断另有组件证据。
+- `r10-exit` 返回 `completed/resources_ended`、revision 8、`managerExiting=true`。原管理器 PID 41020 首次 Wait 为 0，输出另含 `can't open file for write !`。R10 回执、HTTP 观测和原 Wait 存于本轮隔离 fixture 的运行日志目录。
+
+<a id="us15-r11-takeover-fence"></a>
+
+### 空闲接手后的独立 CLI 栅栏（R11，2026-11-18）
+
+- 使用新合成 home、标签 `us15-ordinary-theme-r11-48591` 与同一管理器镜像。原生窗口 PID 23312、HWND 1246242 从 generation 0、revision 2 的 Agent 控制接手到 revision 3 人工控制。
+- 独立 CLI 分别发出旧会话、当前会话配旧 revision、错误目标摘要的请求，返回 `session_mismatch`、`revision_mismatch`、`target_mismatch`。账本仍为 1 项，控制权和两项资源结束事实不变。
+- 独立 CLI 以合法的独立 runtime 字节、home、project 依次查状态，三种范围分别返回 `rejected/not_running`，原目标前后回执一致。将同一 EXE 字节复制至另一独立路径，保留准确的原 runtime 目标，独立进程查询返回 `unknown/delivery_unconfirmed`、无实例 ID、保留数 0。原镜像 CLI 的前后回执一致，仍为人工控制、revision 4、保留数 1 和两项资源结束。此用例覆盖进程镜像身份，SID 与 Windows session 的错配由组件覆盖。
+- 转交观察器因无法确认输入框的精确 Agent 值停在准入前，未触发转交。实际定向转交见 [R9](<#us15-r9-agent-loop>)。
+- 原生窗口单次执行 `退出 Aboard` 后，独立 CLI 确认 revision 4、`managerExiting=true`、`generationEnded=true`、`sessionResourcesEnded=true`。该次记录时原管理器 Wait 未返回，退出结果记为 unknown；结案复核时该原进程已自行以退出码 0 结束，见下方对照表与结案结论。真实开发会话的 CLI 退出及原 Wait 证据见 [R9](<#us15-r9-agent-loop>) 和 [R10](<#us15-r10-agent-negatives>)。
+
+#### R11 原生窗口退出对照（2026-11-18）
+
+三次隔离对照均由独立 CLI 取得控制，再在原生窗口接管并单击一次 `退出 Aboard`。退出结果以启动时取得的管理器进程句柄为准。
+
+| 管理器构建（SHA-256） | 实际结果 |
+| --- | --- |
+| R11 原镜像 `ea196ec0e1e2aa117883a200412a7b5ff3e0e8c235b323b80dd3050423c492ae` | 新 home 和端口下，PID 65440 从未启动开发服务。退出后 revision 4、`managerExiting` 和两项资源结束标志均符合预期，原句柄在 5 秒内未收到进程结束信号。与原 R11 PID 23312 一样，记录时最终退出码为 unknown。结案复核：PID 23312 与 PID 65440 均已在无外力下自行以退出码 0 结束；另在全新隔离 fixture（端口 49091、PID 66076）不挂调试器单击一次 `退出 Aboard` 可稳定复现挂起，采样到 UI 线程停在 `win32u!NtUserGetMessage`→`USER32!GetMessageW` 消息循环、未见 `WM_QUIT`，即退出回调链在该旧镜像上未走到 `PostQuitMessage`。 |
+| 当前带跟踪构建 `ff01a8cb7da9c89381910f90daf6a5f659bf0821f01c3b8cdb4b921e61838981` | PID 56360 记录 `close-gate-ready-with-dispatch`、`runtime-quit-enter`、`before-close-allowed`、`runtime-quit-return`，约 145 ms 后记录 `gui-loop-ended`。原 Wait 返回 0。启动与关闭时的 Go 覆盖率采样失败，此处使用阶段日志和原 Wait。 |
+| 当前普通构建 `87ff2cf60a9a880c615317bc8680f454c627edd55078531643dd21f0a015b161` | PID 64792 通过同一原生窗口操作，原 Wait 返回 0。 |
+
+空闲复现排除了开发服务尚待排空作为必要条件。两份普通 EXE 均报告 Go 1.27.2、Wails 2.11.0、相同构建标签、相同 Git revision 及 `vcs.modified=true`。两者的关闭回调均含 `hideToTray`、`beforeClose` 和调用 `runtime.Quit` 的路径。旧镜像缺少本次阶段跟踪，构建元数据也不足以还原当时工作树和内嵌前端的精确字节；也无 Go 符号/DWARF，无法把采样到的帧地址符号化到具体 Go 函数，因此旧镜像退出回调链究竟在哪一个 Go 阶段中断未能精确归因。**结案结论（2026-11-19）**：本次对照中，仅历史旧镜像（`ea196ec0…`）观察到 R11 原 Wait 超时，首次结果仍为 unknown。两个历史进程后来均自行以退出码 0 结束。当前带跟踪构建 `ff01a8cb…` 与当前普通构建 `87ff2cf6…` 在同一原生窗口退出操作下均干净退出 0（原 Wait 0，见上表）。本次两份当前构建的对照范围内，退出挂起未复现，现结束对历史镜像的 Go pclntab 符号化调查。如后续在当前构建复现，再以带阶段跟踪的构建定位。
+
+<a id="us11-public-gui-actual-20261119"></a>
+
+## 开发启动器公开 GUI 实测（US11，2026-11-19）
+
+使用公开启动器构建入口 `-SyntheticDevelopmentRestart`，构建标识 `20261118T191305Z-1689107e6b17`，独立合成 source、home 与 origin `47141`／`47142`。真实 GUI Start 使第一代 Host／helper／client 和 Vite 就绪。GUI Open 先显示接入待定，随后显示尚无页面接入。一次合成 Go 源变化产生两份完成的构建 manifest，随后 GUI 显示 `运行已结束但报告失败`，第二代未就绪。原 Host／helper／client／Vite 随后均已退出，两个端口关闭，原 Job 的 active 和 listed 均为 0。该镜像没有保留内层失败类别，具体原因仍未确认。
+
+在终态后点击一次 GUI Exit，窗口进入 `正在退出…`。重启前未拿到启动器原 Wait／EOF。宿主于本机 04:02:29 重启后复核，原 PID、独立路径进程及两端口均已消失，原 Wait／EOF 继续记为 unknown。合成 Go 探针在重启前按原字节条件移除。此次未建立可信页面接入，WB134／WB135 没有新增浏览器证据。
+
+<a id="us11-t079-backfill-20261122"></a>
+
+## 开发启动器聚焦复验与公开切代取证边界（2026-11-22）
+
+固定入口离线复验 T074–T077，覆盖 watcher、构建与产物认证、会话准入、切代保护、联合协议与合成干净尾。首次运行在测试前因 Go 工具链 checksum 查询退出 1。将已缓存的 Go1.27.2 前置到本次进程 PATH 后以同一固定入口运行，49 项通过，`TestDevelopmentCaptureRejectsReparse` 因 Windows symlink 权限不可用跳过。两次所核输入各自在运行前后相同。命令、输入指纹、原始结果和有序任务 REVIEW 见[回填留证](<../../.data/logs/us11-current-nongui/T079-backfill-20261122.md>)。
+
+11-19 公开 GUI 记录中，最后可确认的构建结果是第二份 manifest 落盘。源码中的私有候选选择要求本轮构建器的内存 receipt，再固定并认证产物（`prepareDevelopmentSelection`，`cmd/aboard-launcher/development_selection_windows.go`）。该函数没有 Stop 或 source 所有权。该轮只留下 GUI 汇总失败，缺少可判别的后续切代分支及第二代可信 ready，原因仍为 unknown。第一次 Open 未取得可信页面，原服务、端口与 Job 已排空，原启动器 Wait／EOF 仍为 unknown。本轮仅复核既有观测和源码，实际 GUI 取证沿用原记录。
+
+T078 由 Host integration coordinator 补 manifest 落盘后至可信 ready 的可判别分支证据，并取得该轮自身资源尾。Workbench 11-18 原任务保留旧能力 403、新配对 200、CSS 同 Document 且零重绑的部分观察。WB134／WB135 的原 owner 仍需交接与同一轮可信 ready 对齐的页面与浏览器证据，覆盖迟到及未消费旧码、核心 HMR 恢复和实际重连。T079 由 Host documentation／integration owner 沿 [FR045／SC029](<spec.md#development-source-restart>) 与 [V044–V048](<tasks.md#development-source-restart>) 记录组件覆盖及尚缺的运行证据。
+
+<a id="us14-development-native-expiry-20261126"></a>
+## US14 开发模式授权到期与恢复复验（2026-11-26）
+
+[US14 验证入口](<tasks.md#multi-tab-connection>)的本轮差集是原生客户端五分钟授权到期及可信重新进入。用独立 Home、固定驱动与真实 Windows Chrome 运行 `TestActualLauncherBrowserMultitabNormalAndDevelopment/development`，设置 `ABOARD_LAUNCHER_BROWSER_EXPIRY_PROBE=1`。首次连接成功后超过授权期限，原页整页刷新及启动器新开页均呈现本地连接不可用。停止原实例后，测试等待 worker 退出及 EOF，再核原运行标记已清除。过期逻辑 End 的最终结果仍未确认，测试单独核对了该退出结果。同 Home 启动新实例后，由启动器新开页面和整页刷新均恢复连接，随后正常停止。该用例通过，包退出码 0。历史日用实例的请求路径及拒绝分类未取得证据。
+
+## US14开发模式同实例续期复验（2026-11-26）
+
+修复后用独立 Home、隔离端口及真实 Windows Chrome 重跑 `TestActualLauncherBrowserMultitabNormalAndDevelopment/development` 的到期探测。初次连接成功后等待 5 分 5 秒，原标签页整页刷新恢复就绪，原启动器新开的标签页也就绪，两步均沿用同一 Host。随后从原启动器停止，确认逻辑会话成功结束、原进程退出、流到达 EOF，活动标记已清除。测试用时 309.15 秒，退出码 0。另由 `TestClientSessionRenewConfirmedBounded` 验证续期后仍可撤销，并拒绝过期会话续期。
+
+本轮 Host SHA-256 为 `34c62b7a0d1ceb5d28d7f8e74e926d2d9b5f0c0fe34417752f9692fb8189fd6d`，客户端 SHA-256 为 `81afe125d16d3fbd007ed3afc1be40eaddc4040217ab38b8fb1cd50d4b69515`。原始结果见 [Chrome 验证日志](<../../.data/logs/native-renewal-chrome-20261126.log>)。验证覆盖开发模式，日用环境待启用。

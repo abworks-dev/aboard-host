@@ -1,9 +1,9 @@
 # 001 Tasks — 独立 Go Host 与目录工作区基础闭环
 
 **执行基线：001 / 2026-10-18；任务勾选与G/V状态只依据实际证据更新。**
-当前功能授权与历史批准仅见[授权记录](<authorization.md>)。本文件的任务生成质量记录及原输入哈希保留历史截面，不宣称技术门或业务验收已通过。
+当前功能授权与历史批准仅见[项目授权记录](<../../.specify/memory/authorization.md>)。本文件的任务生成质量记录及原输入哈希保留历史截面，不宣称技术门或业务验收已通过。
 
-权威输入：[规格](<spec.md>)、[宪章1.0.0](<../../.specify/memory/constitution.md>)、[计划](<plan.md>)、[研究](<research.md>)、[数据模型](<data-model.md>)、[公共协议](<contracts/api.md>)、[长期范围与唯一路线](<../../docs/scope.md#31-长期数据策略与单一实现范围designed未实现>)。沿用原架构/长期数据策略，不重新选型或分配feature编号。
+权威输入：[规格](<spec.md>)、[宪章1.0.0](<../../.specify/memory/constitution.md>)、[计划](<plan.md>)、[研究](<research.md>)、[数据模型](<data-model.md>)、[公共协议](<contracts/api.md>)、[长期范围与唯一路线](<../../docs/product.md#31-长期数据策略与单一实现范围>)。沿用原架构/长期数据策略，不重新选型或分配feature编号。
 
 ## 阅读任务与证据
 
@@ -34,7 +34,7 @@
 
 ## 执行约束与门
 
-1. 当前功能阶段与连续执行权限仅以[授权记录](<authorization.md>)为准；任务生成时复选框初始未勾选不是当前执行限制。只读analyze期间不写入，退出分析处理阻断后才推进依赖；不得以T001或技术spike绕过技术门。
+1. 当前功能阶段与连续执行权限仅以[授权记录](<../../.specify/memory/authorization.md>)为准；任务生成时复选框初始未勾选不是当前执行限制。只读analyze期间不写入，退出分析处理阻断后才推进依赖；不得以T001或技术spike绕过技术门。
 2. `agent` 表示后续获准执行的主Agent；同一协调者拥有接口、集成和Git操作。涉及项目所有权/module path等外部事实由用户提供或真实仓库证据确认，Agent不能自造批准。所有Git提交/远端/发布另行授权。
 3. 所列业务源路径是拟议实现位置，不因列出路径即视为已存在。现有文件改动前先读；实现需调整位置时保持任务ID/责任/验证映射，不制造重复owner。
 4. 每个运行证据记录：输入/源码指纹、Go/driver/SQLite/Windows/文件系统版本、合成样本与故障阶段、命令/退出码、PID时间线、观察值及证据位置。结果只用passed/failed/skipped/unverified；错误诊断与业务未验证分开。开发诊断/运行日志及合成数据根仅Git忽略的 `.data/logs/001-validation/`，工具/缓存在忽略的 `.data/`；不使用真实用户数据。
@@ -98,9 +98,28 @@ G门允许的未来工作只是受限合成验证与必要适配器，不能把s
 - 目录链：T009 → T010/T011 → T013/T014；区事实T012也依赖T009；T015只有inspect权限，不因此获得可写访问。
 - 保存链：T016 → T017/T018 → T019 → T020 → T021；T022汇合所有公共能力，T023再建设真实外部验证环境；T024–T030各自提供范围明确的证据，T031回归后才到T032汇总。
 - 所有依赖均显式列在任务行。暂不标`[P]`：单一协调者、共享Win32/认证/存储契约与真实进程/故障环境，现阶段不承诺安全并行。将来确需并行，先冻结接口与binary指纹，分离写入所有权/合成根/端口/凭据/输出，再在任务评审中明确标记，不能只因文件名不同就并行。
-- **历史首批（从零建立基线时）**：T001 → T002 → T004 → T003 → 其余T005–T009。该顺序保留原module来源/静态契约/建模块后验证字节的依赖，不是要求当前重复初始化或创建远端。
-- **历史执行增补（T009恢复至T025签收截面；当前见任务行与最终汇总）**：两源变更已明确，受影响门与全仓组合三轮真实复验并新冻结T009；已依T010 → T012 → T011完成真实局部三轮与vet，T011交付竞态及原生路径别名窄修后又以最终源码全仓三轮/组合实际通过；T013/T015经局部真实回归和代码审阅签收（已修committed创建在真实保存后reconcile错误要求genesis）；T014已接入物理身份/closed准入/统一查询reconcile，权限审阅问题已修且真实局部三轮、全仓测试及vet通过；T016已完成既有区open/保守显式日志恢复及冷unknown围栏局部实现，最终四包三轮、全仓回归和vet通过；T017已接当前正式读取与作用域游标并以真实受限主体/A-B同键验证，focused三轮、全仓及vet通过；T018不可变持久预览已通过真实权限/SQLite刷写负例与focused三轮、全仓/vet；T019唯一正式保存已通过同key原receipt/跨区隔离与真实admission/正式COMMIT逐刷写故障、取消等待交付分离测试，focused三轮、全仓/vet通过；T020已接原key/当前权限调查、同lease原连接实际结束后fresh同历史验证、确定未提交持久收尾与不重放围栏，六个原生刷写故障及冷accepted/恢复清理重试经focused三轮、全仓/vet通过；T021已接独立有界队列、32/64准入、未知物理操作保留名额、调查/排空优先与close/shutdown代际收尾，真实native刷写悬置下满A/B独立保存、六个刷写错误后的unknown close/显式调查及四包三轮/全仓/vet通过；T022 Host/HTTP/受保护pipe、当前能力、已知物理停机和同区save/close key边界已通过各自真实局部回归，同一容量已接HTTP body前准入、原调查claim和真实Write/Flush后交付收尾，并通过实际31A/31B+installation慢body、拒绝小body/chunked及正式receipt交付失败回归；inspection原生Close-unknown的资源owner、原容量、工厂错误持有及停机围栏亦已补齐并经六包三轮、全仓/vet/CLI构建；按本文件第7条T022局部门完成；T023外部harness已通过真实生产exe启动/认证/单条保存/正常退出/新进程重开、独立写者真实SQLite保存/持锁、受控空闲进程kill与门禁负例的可控性检查，最终三轮/全仓/vet/CLI构建exit0。T024已实际完成五个创建持久checkpoint中断/丢回执→正常新进程调查/reconcile子集，tag门禁/定向三轮/全仓/vet/正常及tag构建通过；随后实际外部非空create、逐次重复登记、副本拒绝、公开closed/drained后两次同卷relink/CAS正反控、内核生存期重叠的唯一首建及七类既有安装异常亦经定向三轮/全仓/vet通过，修复非空与副本两项typed错误映射，并校正五阶段证据误写；随后登记finalize baseline实测三个native Flush边界逐项真实BOOL0/SQLite1034/ErrUnknown、同进程共享授权围栏/安装锁保留、实际旧进程结束后正常生产Host按原key显式reconcile，以及前三残留open/register/新key create拒绝亦已接入全部V008并经tag默认/legacy panic(nil)门禁三轮、定向三轮、全仓/正常及tag vet/两CLI构建exit0；按冻结固定profile签收T024/V008，不把强杀称排空或推成硬断电证明。T025又完成38例有限归因与安装/工作区各七个真实fixture初始化checkpoint，补窄拒绝安装未证明sidecar，最新三轮/全仓/双构建-vet通过；随后canonical missing/真实junction两例亦补齐原严格gate下归因，40例有限归因/完整V009三轮、全仓及正常/tag/helper构建与vet均0，按固定支持profile有限范围签收T025/V009；下一批T026/V010，最终V010–V015仍未签收，T027仍负责A/B各10条及更新的正式重启闭环。每项源码/命令/日志指纹和历史失败见[研究当前证据](<research.md>)。暂停时草稿不因存在而完成；不提前宣称001完整验收，不运行Provider/插件，不使用历史pass覆盖新源。
-- 当前analyze/实现的阶段顺序与权限仅见[授权记录](<authorization.md>)。不改前置hook，不将任务文件存在视为analyze或技术门已通过；分析结果及后续修复须区分只读检查与退出后的写入。
+
+T001–T025 历史首批顺序与逐轮签收叙述，含当时“下一批T026/V010、V010–V015 未签收”。现行状态见 current-state 与 plan 最终汇总；原失败/unknown 不因迁移改变。
+
+[迁移正文](<archive.md#tasks-historical-batches-through-t025>)。
+
+- 当前analyze/实现的阶段顺序与权限仅见[授权记录](<../../.specify/memory/authorization.md>)。不改前置hook，不将任务文件存在视为analyze或技术门已通过；分析结果及后续修复须区分只读检查与退出后的写入。
+
+<a id="directory-workspace-lifecycle-20261123"></a>
+
+## 真实目录工作区生命周期增补
+
+- [x] T033 本仓登记所有者实现闭合锁内的安装所有者注销与原键结果、版本递增、授予撤销及同身份恢复。验证重复、版本、拒绝和持久性。
+- [x] T034 依赖 T033，冻结主契约、生成绑定及可信本机前门，验证授权、行为及失败映射，交接版本和指纹给 Workbench。
+- [x] T035 依赖 T034 及 Workbench 接收，实跑两个新的真实目录，记录创建、切换、两区数据、关闭与注销、重开 Host、旧页面拒绝和同身份数据恢复。
+
+2026-11-24：OpenAPI SHA-256 `5289a179aa1f215253f5bbbd9982e662ca8decccd1b5d260ecb1eb80021b1973`，兼容清单 SHA-256 `3e80d3a4c51ab72ed941bf52542b26250654a97277e2ae11ba05657018a8a079`。生成检查、Host 存储及桥接检查通过。Windows 原生实测覆盖 A/B 数据隔离、注销后访问拒绝、重启后原回执、同身份显式登记与新授予恢复。真实 Workbench 浏览器另覆盖 A/B 创建、打开、关闭、切换及仅注销 A，Host 重启复读保持。两项实测分别为 1.47s 和 7.77s，定向构建隔离了同期 WB104 测试文件。普通启动器新建 v9 的入口、跨代旧浏览器页面及浏览器侧恢复数据仍待验。[本轮结果](<../../.data/logs/003-validation/directory-lifecycle-browser-r3/results-scoped.log>) · [对应 Workbench 任务](<../../../aboard-workbench/specs/001-workbench-m6-ui/tasks.md#directory-workspace-lifecycle-20261123>)。
+
+2026-11-24 补验。Workbench 在两个真实 Windows 目录中分别保存不同正文，切回每个工作区后只显示该区的一条记录，正文与保存内容一致。注销 A 后 Host 重启，列表仍只含 B。原生复读与浏览器用例分别通过（1.44s、12.67s）。开发启动器首次初始化仍调用默认安装格式，普通启动器入口、跨代旧页面拒绝及页面侧恢复正文保留在 T035。 [补验日志](<../../.data/logs/003-validation/directory-lifecycle-browser-r5/results-scoped.log>)
+
+2026-11-24 r8 再验覆盖三代真实浏览器和两次 Host 重启。注销 A 后，原页面尝试重新打开 A 被拒绝，B 仍可列出。随后显式登记原目录，经新授予重新打开 A，读回原工作区身份和正文。原生用例 1.46s、浏览器用例 23.26s，定向运行通过。T035 尚待普通开发启动器的新安装入口及跨启动器代的旧页验收。[r8 联合日志](<../../.data/logs/003-validation/directory-lifecycle-browser-r8/results-scoped.log>)
+
+2026-11-24 启动器补验。开发启动器在隔离源码副本上通过公开 runtime 配置启动真实 helper、Host 和 client。一次 Go 文件变更触发第二代就绪，两代使用同一 Vite 进程，最终 Stop、Wait、EOF 和资源释放均通过（523.25 s）。结束后只读打开本次安装库，确认 `user_version=9`、注销回执表存在、体验工作区已登记。普通开发入口的新安装格式已核实。按 001 规格完成 T035 工程验证。旧页在注销后的拒绝由 r8 验证。保留同一浏览器页面跨启动器换代的迟到响应验证归 003 T078／Workbench WB134。[两代运行日志](<../../.data/logs/003-validation/directory-lifecycle-browser-r8/isolated-launcher-r4-results.log>) · [安装库冷读检查](<../../.data/logs/003-validation/directory-lifecycle-browser-r8/read-cold-profile-r4.py>)
 
 ## 需求与验证追踪
 
@@ -241,7 +260,7 @@ G门允许的未来工作只是受限合成验证与必要适配器，不能把s
 
 - 过程：A/B使用相同显示名/临时键与不同正文，交错保存/读取；未认证/失效/只有A权限身份伪造目标、resource/candidate/operation等；分别关闭A及停机合成损坏A，B均新增/更新/读取至少1条；另测A长IO/32每区、64安装准入边界及共享授权提交未知。
 - 通过标准：零串区/越权/目标内容泄漏，坏A/关A不取消或阻塞B独立操作；满额在admission前429，不把未物理结束/未知当已释放名额，B仍能推进，调查/排空不自饿死。共享安全未知只阻断真实依赖并解释范围，不能绕过当前权限；进程/磁盘/机器共享故障仍可能跨区。
-- 覆盖：US1/5；FR-002–003/020–026；SC-004/005。责任：T029 / agent；环境：T023、受限会话/受控授权故障和独立合成根；当前证据：**passed（2026-10-20T13:05:58+08，固定profile）**。六类真实独立Host闭环各5次（首轮+三轮+全仓）：同名同key A/B精确row/receipt与伪造resource/candidate/operation归属、A-only真实主体/缺失伪造及真实3秒过期会话、closed/corrupt A下B新增更新读取且坏源不改、原native formal COMMIT在途加30A/31B/1installation慢body的31/63 ordinary边界、真实native COMMIT unknown后62慢body下原key调查仍保留名额/锁直至显式reconcile物理结束、实际安装finalize unknown阻断7个真实授权依赖/当前伪造会话仍拒绝/新Host原安装key显式reconcile。唯一生产窄修为ErrAuthorizationUnknown明确installation错误范围，不放宽授权。251源/profile/工具/四复用exe未漂移，30份JSON结构/hash另验；定向三轮32.816s、五包原生三轮、全仓全部0（external317.915s）、全仓normal/tag vet与tag四包/diff0；原01–04失败保留，源码/命令/扫描范围与证据见[本轮记录](<research.md#t029-v013独立进程隔离与共享依赖2026-10-20implemented固定profile-v013-passed>)。32/64含控制保留、是HTTP操作限额，不改变迁移基线Native/Build预算，不代表性能SLA或共享crash/OOM/磁盘故障完全隔离；T030–T032/001仍待验。
+- 覆盖：US1/5；FR-002–003/020–026；SC-004/005。责任：T029 / agent；环境：T023、受限会话/受控授权故障和独立合成根；当前证据：**passed（2026-10-20T13:05:58+08，固定profile）**。六类真实独立Host闭环各5次（首轮+三轮+全仓）：同名同key A/B精确row/receipt与伪造resource/candidate/operation归属、A-only真实主体/缺失伪造及真实3秒过期会话、closed/corrupt A下B新增更新读取且坏源不改、原native formal COMMIT在途加30A/31B/1installation慢body的31/63 ordinary边界、真实native COMMIT unknown后62慢body下原key调查仍保留名额/锁直至显式reconcile物理结束、实际安装finalize unknown阻断7个真实授权依赖/当前伪造会话仍拒绝/新Host原安装key显式reconcile。唯一生产窄修为ErrAuthorizationUnknown明确installation错误范围，不放宽授权。251源/profile/工具/四复用exe未漂移，30份JSON结构/hash另验；定向三轮32.816s、五包原生三轮、全仓全部0（external317.915s）、全仓normal/tag vet与tag四包/diff0；原01–04失败保留，源码/命令/扫描范围与证据见[本轮记录](<research.md#t029-v013独立进程隔离与共享依赖2026-10-20implemented固定profile-v013-passed>)。32/64含控制保留、是HTTP操作限额，不改变迁移基线Native/Build预算，不代表性能SLA或共享crash/OOM/磁盘故障完全隔离。在本条2026-10-20取证时，T030–T032/001仍待验。后续结果见本文件当前状态与对应任务。
 
 ### V014 — 断连、物理排空、旧epoch与持久历史分界
 
@@ -257,9 +276,7 @@ G门允许的未来工作只是受限合成验证与必要适配器，不能把s
 
 ## 任务生成时的历史质量记录（非analyze或运行验收）
 
-以下只描述任务生成交付时的事实与当时下一门；后续批准/执行不改写该历史，当前功能授权仅见[授权记录](<authorization.md>)。
+任务生成交付时的历史质量记录：上游指纹、隐含环复核、机械自查与诊断范围；非 analyze 或运行验收，现授权见授权记录。
 
-- 上游七份权威输入指纹未变。主Agent与独立只读审阅均未发现阻断任务拆解的上游语义冲突；不是技术方案已验证。
-- 独立复核曾发现T002/T003的Go验收时点与T004建立模块之间可能形成隐性环。已拆V002a静态冻结/V002b模块后执行，调整依赖及首批顺序；定点复核确认关闭。完成门与后续联合V归属也已明确分开，不靠提前勾任务消除依赖。
-- 机械自查：32项均未勾选、15组V均保留unverified、依赖引用完整且无环、14个本地文档链接/锚点有效；全部六个US、28项FR与九项SC有任务/验证归属。该检查只证明文档结构和引用，不证明需求覆盖的运行正确性。
-- 诊断仅存忽略的 `.data/logs/`。本轮无go.mod/代码/机器契约实现，无技术G/V执行；未调用speckit-analyze、未改其hook，未提交/push、未运行Provider/插件、未迁移真实数据。下一门是用户任务评审，再按规则只读analyze并另行取得实现授权。
+[迁移正文](<archive.md#tasks-generation-quality-record>)。
+
