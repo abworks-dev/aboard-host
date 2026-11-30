@@ -1,0 +1,59 @@
+{
+  "upstream": "https://github.com/softaworks/agent-toolkit",
+  "commit": "3027f20f3181758385a1bb8c022d4041dfb4de84",
+  "license": "MIT",
+  "installed_scope": "Host project .agents/skills; not global and not automatically loaded by a parent/Workbench session",
+  "local_policy": "See docs/architecture/AGENTS.md and tools/diagrams/README.md; project safety and C4 rules override general examples; no global install, remote render or source deletion",
+  "files": {
+    "README.md": {
+      "git_blob_sha1": "5bccc2802e30398a26580869919112dbfb526a1e",
+      "sha256": "e2f7f6e8d4415c57368cf0492eb98b12be18526f963383a9e64dcb741eb602de",
+      "bytes": 9352
+    },
+    "SKILL.md": {
+      "git_blob_sha1": "6ecbbaf9854ada56cc8e01cde47915e3c34277b7",
+      "sha256": "79bca3c767a821a28aa7d83a9673010b2066afa4889923ea5946153c8967e824",
+      "bytes": 7479
+    },
+    "references/advanced-features.md": {
+      "git_blob_sha1": "0c7bfca5c2df922f6989d2de77ff15e9d4567ff6",
+      "sha256": "5b816a153915de49ccae229a70103e724f68c3fc8b7a5b38f67a59f973af37bc",
+      "bytes": 10365
+    },
+    "references/architecture-diagrams.md": {
+      "git_blob_sha1": "f4e2ec844eb08b7fd89260e6def0e2737cac8564",
+      "sha256": "117bc72208e20dacb355d007b444dce7433f174a0ba9b76ab0a3361b8d580706",
+      "bytes": 4858
+    },
+    "references/c4-diagrams.md": {
+      "git_blob_sha1": "bc4d6982c13a5b540b42ef3162c881a5125e261b",
+      "sha256": "28e73813c730721995aab4084b913459687a8065f28e2a5e8ef7a94cd8116fd9",
+      "bytes": 15266
+    },
+    "references/class-diagrams.md": {
+      "git_blob_sha1": "514dac04f6a1e424e2d8a76f4309f31796687a32",
+      "sha256": "5eba3606f37be8409843826901f0c846a1bd4796e2e9145c787d4e5ba1646ce3",
+      "bytes": 6915
+    },
+    "references/erd-diagrams.md": {
+      "git_blob_sha1": "ba577ea9d1b81eeb935f2ba6d777f8eccaa54306",
+      "sha256": "639ee58f4925e0721fc3a2c70fd083ec256fe861baa62a56d039c01315fc58ff",
+      "bytes": 12348
+    },
+    "references/flowcharts.md": {
+      "git_blob_sha1": "1a43c5827457b23152d3de6ba9a0774d7da83a2e",
+      "sha256": "73b599797659ced9211ab947e3d4aee4f3ef2bfb4c1aefcfd6537276d2a21f96",
+      "bytes": 9844
+    },
+    "references/sequence-diagrams.md": {
+      "git_blob_sha1": "027b5b5d046272151923da3d29254746774458df",
+      "sha256": "11900f082d21c7e3fc0addcd2bf50689a1c36a5af806207942a2f772cb5e2b3b",
+      "bytes": 9213
+    },
+    "LICENSE": {
+      "git_blob_sha1": "fc473440ee9ae27aa3d774bcd3888496ef0fad2d",
+      "sha256": "4b4447da5344f8b2d3a8a19ba8366d1ac7a24d9ab4690bd04576dc772ddf8321",
+      "bytes": 1072
+    }
+  }
+}

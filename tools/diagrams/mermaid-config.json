@@ -1,0 +1,30 @@
+{
+  "theme": "base",
+  "securityLevel": "strict",
+  "htmlLabels": false,
+  "look": "classic",
+  "handDrawnSeed": 42,
+  "deterministicIds": true,
+  "deterministicIDSeed": "aboard-architecture-v1",
+  "fontFamily": "Microsoft YaHei, Segoe UI, Arial, sans-serif",
+  "themeVariables": {
+    "fontSize": "18px",
+    "primaryColor": "#eaf2fb",
+    "primaryTextColor": "#152638",
+    "primaryBorderColor": "#4577a6",
+    "lineColor": "#52677e",
+    "secondaryColor": "#eef7f1",
+    "tertiaryColor": "#f6f8fb",
+    "clusterBkg": "#f6f8fb",
+    "clusterBorder": "#91a5b9",
+    "edgeLabelBackground": "#ffffff"
+  },
+  "flowchart": {
+    "wrappingWidth": 300,
+    "curve": "linear",
+    "nodeSpacing": 35,
+    "rankSpacing": 65,
+    "padding": 18,
+    "useMaxWidth": true
+  }
+}

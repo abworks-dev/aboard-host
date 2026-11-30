@@ -1,0 +1,35 @@
+---
+title: Aboard 运行结构：请求经过哪些信任边界
+---
+flowchart TB
+    subgraph bnd_browser["浏览器页面边界：不持有 Host bearer"]
+        ctr_renderer["Workbench renderer<br/>[Browser application] UI、草稿与查询缓存"]
+    end
+    subgraph bnd_native["可信 native 客户端：自身的 loopback HTTP listener"]
+        cmp_bridge["同源有限 HTTP 桥<br/>[Component] 精确页面登记、pageId 与 CSRF"]
+        cmp_connection["可信 Connection<br/>[Component] 受保护 bootstrap 与活实例关联"]
+        cmp_bridge -->|"严格动作分派；不是任意代理"| cmp_connection
+    end
+    subgraph bnd_host["独立 Go Host：另一个业务 listener"]
+        ctr_host["Host TLS 业务入口<br/>[Application] 当前身份、工作区授权与正式提交"]
+    end
+    subgraph bnd_storage["工作区正式事实：仅由 Host 管理"]
+        ctr_sqlite[("SQLite<br/>[Data store] 正式状态、版本、引用")]
+        ctr_objects[("不可变对象<br/>[Data store] 原始字节")]
+    end
+
+    ctr_renderer -->|"同源 join / 有限 actions"| cmp_bridge
+    cmp_connection -->|"TLS 1.3：先核精确 pin，再发 Host bearer"| ctr_host
+    ctr_host -->|"校验后读写正式状态"| ctr_sqlite
+    ctr_host -->|"校验原始字节与摘要"| ctr_objects
+
+    classDef browser fill:#eaf2fb,stroke:#4577a6,color:#152638
+    classDef trusted fill:#eef7f1,stroke:#4c8060,color:#173622
+    classDef store fill:#f1eef8,stroke:#7a6596,color:#30233e
+    class ctr_renderer browser
+    class cmp_bridge,cmp_connection,ctr_host trusted
+    class ctr_sqlite,ctr_objects store
+    style bnd_browser fill:#f7faff,stroke:#7c9bb9,stroke-dasharray:5 5
+    style bnd_native fill:#f5faf7,stroke:#749b80,stroke-dasharray:5 5
+    style bnd_host fill:#f5faf7,stroke:#749b80,stroke-dasharray:5 5
+    style bnd_storage fill:#faf8fd,stroke:#9b89b4,stroke-dasharray:5 5
