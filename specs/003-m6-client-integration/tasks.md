@@ -12,6 +12,10 @@
 <a id="current-state"></a>
 ## 现行摘要：已验子范围、剩余门与下一动作
 
+<a id="development-workbench-dev11"></a>
+
+V076 开发工作台正文已在 `0.2.16-dev.11` 通过（构建 `20261202T152329Z-45ded56772b4`）。Workbench 将外置缓存中的依赖映射到 Client 支持的模块路径。由于 `dev.10` 引用的冻结产物已缺失，该候选采用普通 `0.2.15` 配套的 Host／Client，并在包内各保留一份。独立安装中实际点击「打开工作台」后，默认 Zen 新增标签并显示「创建首个服务管理员」；[页面回执](<../../.data/logs/003-validation/zen-dev-20261202/isolated-9ce7c7d2-page.json>)与[退出回执](<../../.data/logs/003-validation/zen-dev-20261202/isolated-9ce7c7d2-exit.json>)记录该轮结果。验收后[本机开发通道发布](<../../.data/logs/003-validation/zen-dev-20261202/published.json>)，固定入口打开同一构建并显示 `0.2.16-dev.11`，[入口回读](<../../.data/logs/003-validation/zen-dev-20261202/installed-43f8774d-entry.json>)。普通通道为 `0.2.15`。本轮页面检查止于表单呈现，业务验证仍见 V073。
+
 <a id="local-workbench-account-login"></a>
 ### 本机工作台账号登录
 

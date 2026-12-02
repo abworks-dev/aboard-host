@@ -1,5 +1,10 @@
 # 003 Plan — M6可信客户端集成与第二消费者
 
+<a id="shared-development-preview"></a>
+## US17 单入口共同开发预览
+
+日常从根入口选择「开发模式」时，管理器从选定开发包核验原生程序，从 Host 旁的 `aboard-workbench` 读取前端。启动检查、Vite 和源码状态观察使用同一目录。读取相邻源码时，助手将 Host 下的 `.launcher-fixtures/local-workbench-cache` 传给 Vite 驱动，每次运行在其中创建独立的依赖缓存，工作台源码目录只需可读。Workbench 将本轮外置缓存依赖映射至 Client 支持的模块路径，并由 Vite 处理请求。源码缺失时在启动前提示。手动打开共同预览时指定预览包清单，管理器使用该包的独立 Home 和已接收输入。历史候选仍按其原清单复核。[Workbench 外置缓存设计](<../../../aboard-workbench/specs/001-workbench-m6-ui/plan.md#development-external-vite-cache>)
+
 <a id="design-guide"></a>
 <a id="ordinary-client-contract"></a>
 ## 1. 范围、权威与技术上下文
