@@ -51,8 +51,8 @@
 - 任务变化须由原职责按[完整差异审阅](<docs/development.md#任务正文的人工复核>)核来源、原批准、承诺、证据及剩余门。不重编号、不伪造进度、不借文档维护改变业务范围。结构 REVIEW 供语义审阅。
 - 在原 tasks 当前摘要维护进度，需求增量映射设计、原任务和验收场景，缺口标 unmapped。有效约束、失败、unknown 与尚有效的验收义务按[现行文档职责](<specs/AGENTS.md#三现行文档必须能独立回答什么>)保留。
 - 跨仓只引用契约／状态／证据原 owner，按实际交接核相关输入与漂移。旧 packet／pins 不续签，不以当前字节冒充历史证据或扩大权限。交接材料的读取与证明边界见[历史读取与跨仓证据](<specs/AGENTS.md#历史读取与跨仓证据>)。
-- 文档收尾须运行同一[全域结构检查](<tools/check_docs.py>)，按[输入差集](<docs/development.md#复验与集中执行>)选择受影响工具的合成回归。检查输入、失败和 REVIEW 按[静态检查原约定](<docs/development.md#文档维护静态检查>)处理，禁止用局部检查、换基线、白名单或改模式绕过失败。
-- [文档 CI](<.github/workflows/docs-check.yml>)按[不可变事件基线与独立合成](<docs/development.md#文档静态检查ci>)执行同一全域检查。本地、远端及产品验收分别据实报告，保留原退出码及适用的安全和技术门。
+- 文档收尾须运行同一[全域结构检查](<tools/check_docs.py>)及[合成测试](<tools/test_check_docs.py>)，按[输入差集](<docs/development.md#复验与集中执行>)选择受影响工具的合成回归。默认 maintenance 保护任务整行；混合业务先保留同 base 全域维护失败，依原授权/证据核全量任务差异及承诺未减后，才显式 development 及 `--reviewed-task-updates` 并展示完整差异，不自动 fallback，也不替代自动 maintenance CI；声明不是新授权/验收或自动语义证明。检查输入、失败和 REVIEW 按[静态检查原约定](<docs/development.md#文档维护静态检查>)处理，禁止用局部检查、换基线、白名单或改模式绕过失败。
+- [文档 CI](<.github/workflows/docs-check.yml>)按[不可变事件基线与独立合成](<docs/development.md#文档静态检查ci>)执行同一全域检查：自动 PR/push 固定 maintenance 且不采信夹带声明；仅手动 dispatch 可显式选择 development 及任务差异核对声明，默认仍 maintenance，不以失败自动降级。手动 development 结果不能替代自动 maintenance；本地配置不等于远端已执行或服务端强制门。本地、远端及产品验收分别据实报告，保留原退出码及适用的安全和技术门。
 ### 现行文档与受控历史归档
 
 - 2026-11-04 批准的功能只读档案保历史。有效约束、未闭风险、验收、安全负例、批准次数及 unknown 仍由现行 owner 承担。冻结原文、旧失败与原编号保护继续有效。正式授权留在[项目授权记录](<.specify/memory/authorization.md>)。
